@@ -21,9 +21,14 @@ public class SpoofInterceptor implements Interceptor {
     private static final Map<String, List<SpoofRule>> ruleMap = new ConcurrentHashMap<>();
     private static final Map<String, List<SpoofRule>> prefixRuleMap = new ConcurrentHashMap<>();
     private static AssetManager assetManager;
+    private static NewsProvider newsProvider;
 
     public static void setAssetManager(AssetManager mgr) {
         assetManager = mgr;
+    }
+
+    public static void setNewsProvider(NewsProvider provider) {
+        newsProvider = provider;
     }
 
     public static void addRule(String url, SpoofRule rule) {
@@ -54,7 +59,7 @@ public class SpoofInterceptor implements Interceptor {
                     if (peeked == null) peeked = peekRequestBody(request);
                     if (peeked == null) break;
                     if (rule.matches(peeked.request, peeked.bodyStr))
-                        return rule.handle(chain, peeked.request, assetManager);
+                        return rule.handle(chain, peeked.request, peeked.bodyStr, assetManager);
                 } else {
                     if (rule.matches(request, null))
                         return rule.handle(chain, request, assetManager);
@@ -87,6 +92,17 @@ public class SpoofInterceptor implements Interceptor {
         boolean matches(Request request, String body);
 
         Response handle(Chain chain, Request request, AssetManager assets) throws IOException;
+
+        /** Handle for rules that need the peeked request body (e.g. news event rules). */
+        default Response handle(Chain chain, Request request, String body, AssetManager assets) throws IOException {
+            return handle(chain, request, assets);
+        }
+    }
+
+    public interface NewsProvider {
+        String appendNews(String responseBody);
+        void onSessionStart(AssetManager assets);
+        void onMessagesEvent(String requestBody);
     }
 
     public record StaticRule(String jsonResponse) implements SpoofRule {
@@ -278,6 +294,326 @@ public class SpoofInterceptor implements Interceptor {
                 // we remove this so achievement persona can appear as unlocked
                 item.remove("achievementRewardType");
             }
+        }
+    }
+
+    public static class EntitlementRule implements SpoofRule {
+        private static final String COSMOS_INVENTORY_URL =
+                "https://bedrock-cosmos.app/api/v1.0/player/inventory?includeReceipt=true";
+
+        @Override
+        public Response handle(Chain chain, Request request, AssetManager assets) throws IOException {
+            // Get the original inventory response
+            Response realResponse = chain.proceed(request);
+            String originalBody = realResponse.body().string();
+
+            try {
+                okhttp3.OkHttpClient client = new okhttp3.OkHttpClient();
+                RequestBody cosmosBody = RequestBody.create(
+                        originalBody.getBytes(java.nio.charset.StandardCharsets.UTF_8),
+                        MediaType.get("application/json; charset=utf-8")
+                );
+                Request cosmosRequest = new Request.Builder()
+                        .url(COSMOS_INVENTORY_URL)
+                        .post(cosmosBody)
+                        .build();
+
+                try (Response cosmosResponse = client.newCall(cosmosRequest).execute()) {
+                    if (cosmosResponse.isSuccessful()) {
+                        String cosmosBody2 = cosmosResponse.body().string();
+                        return buildJsonResponse(request, cosmosBody2);
+                    } else {
+                        android.util.Log.w("mchook", "[EntitlementRule] request failed: " + cosmosResponse.code());
+                    }
+                }
+            } catch (Exception e) {
+                android.util.Log.e("mchook", "[EntitlementRule] Error forwarding: "
+                        + android.util.Log.getStackTraceString(e));
+            }
+
+            // Fallback return the original response
+            return buildJsonResponse(request, originalBody);
+        }
+
+        @Override
+        public boolean matches(Request r, String b) { return true; }
+    }
+
+    public static class SessionStartNewsRule implements SpoofRule {
+        @Override public boolean matches(Request r, String b) { return true; }
+
+        @Override
+        public Response handle(Chain chain, Request request, AssetManager assets) throws IOException {
+            Response realResponse = chain.proceed(request);
+
+            if (newsProvider == null)
+                return realResponse;
+
+            String responseBody = realResponse.body().string();
+
+            try {
+                newsProvider.onSessionStart(assets);
+                responseBody = newsProvider.appendNews(responseBody);
+            } catch (Exception e) {
+                android.util.Log.e("mchook", "[SessionStartNewsRule] Error: "
+                        + android.util.Log.getStackTraceString(e));
+            }
+
+            return buildJsonResponse(request, responseBody);
+        }
+    }
+
+    public static class MessagesEventNewsRule implements SpoofRule {
+        @Override public boolean requiresRequestBody() { return true; }
+        @Override public boolean matches(Request r, String b) { return true; }
+
+        @Override
+        public Response handle(Chain chain, Request request, String body, AssetManager assets) throws IOException {
+            if (newsProvider != null && body != null) {
+                try {
+                    newsProvider.onMessagesEvent(body);
+                } catch (Exception e) {
+                    android.util.Log.e("mchook", "[MessagesEventNewsRule] Error: "
+                            + android.util.Log.getStackTraceString(e));
+                }
+            }
+            return chain.proceed(request);
+        }
+
+        @Override
+        public Response handle(Chain chain, Request request, AssetManager assets) throws IOException {
+            return handle(chain, request, null, assets);
+        }
+    }
+
+    public static class PersonaMenuAppendRule implements SpoofRule {
+        private final String dropdownAppendPath;
+        private final String featuredAppendPath;
+
+        public PersonaMenuAppendRule(String dropdownAppendPath, String featuredAppendPath) {
+            this.dropdownAppendPath = dropdownAppendPath;
+            this.featuredAppendPath = featuredAppendPath;
+        }
+
+        @Override public boolean matches(Request r, String b) { return true; }
+
+        @Override
+        public Response handle(Chain chain, Request request, AssetManager assets) throws IOException {
+            Response realResponse = chain.proceed(request);
+            String bodyStr = realResponse.body().string();
+
+            try {
+                String dropdownRaw = readAsset(assets, dropdownAppendPath);
+                String featuredRaw = readAsset(assets, featuredAppendPath);
+
+                JSONArray appendArray = new JSONObject(dropdownRaw).optJSONArray("rows");
+                JSONArray featuredItemsArray = new JSONObject(featuredRaw).optJSONArray("rows");
+
+                JSONObject root = new JSONObject(bodyStr);
+                JSONObject result = root.optJSONObject("result");
+
+                if (result != null) {
+                    JSONArray layout = result.optJSONArray("layout");
+                    if (layout != null) {
+                        JSONObject targetSection = null;
+
+                        // Locate "rows"
+                        for (int i = 0; i < layout.length(); i++) {
+                            JSONObject section = layout.optJSONObject(i);
+                            if (section != null && "rows".equals(section.optString("sectionName"))) {
+                                targetSection = section;
+                                break;
+                            }
+                        }
+
+                        // Fallback to layout[0]
+                        if (targetSection == null && layout.length() > 0) {
+                            targetSection = layout.optJSONObject(0);
+                        }
+
+                        if (targetSection != null) {
+                            JSONArray targetArray = targetSection.optJSONArray("rows");
+                            if (targetArray != null) {
+
+                                // Insert at index 1
+                                if (featuredItemsArray != null) {
+                                    for (int i = 0; i < featuredItemsArray.length(); i++) {
+                                        targetArray = shiftInsert(targetArray, 1, featuredItemsArray.optJSONObject(i));
+                                    }
+                                }
+
+                                // Find insertion for LightDropdown
+                                int insertIndex = -1;
+                                for (int i = 0; i < targetArray.length(); i++) {
+                                    JSONObject rowObj = targetArray.optJSONObject(i);
+                                    if (rowObj != null && "LightDropdown".equals(rowObj.optString("controlId"))) {
+                                        insertIndex = i;
+                                        break;
+                                    }
+                                }
+
+                                // Insert main dropdown items sequentially
+                                if (appendArray != null) {
+                                    if (insertIndex != -1) {
+                                        for (int i = 0; i < appendArray.length(); i++) {
+                                            targetArray = shiftInsert(targetArray, insertIndex, appendArray.optJSONObject(i));
+                                            insertIndex++; // Increment to preserve sequential file order
+                                        }
+                                    } else {
+                                        // Fallback
+                                        for (int i = 0; i < appendArray.length(); i++) {
+                                            targetArray.put(appendArray.optJSONObject(i));
+                                        }
+                                    }
+                                }
+
+                                // Re-save mutated structure back into section root
+                                targetSection.put("rows", targetArray);
+                            }
+                        }
+                    }
+                }
+
+                return buildJsonResponse(request, root.toString());
+
+            } catch (Exception e) {
+                android.util.Log.e("mchook", "[PersonaMenuAppendRule] Error mutating arrays: " + android.util.Log.getStackTraceString(e));
+            }
+
+            return buildJsonResponse(request, bodyStr);
+        }
+
+        private JSONArray shiftInsert(JSONArray source, int index, JSONObject value) throws JSONException {
+            JSONArray result = new JSONArray();
+            int len = source.length();
+            if (index < 0) index = 0;
+            if (index > len) index = len;
+
+            for (int i = 0; i < len; i++) {
+                if (i == index) {
+                    result.put(value);
+                }
+                result.put(source.get(i));
+            }
+            if (index == len) {
+                result.put(value);
+            }
+            return result;
+        }
+    }
+
+    public static class DressingRoomPersonaProfileRule implements SpoofRule {
+        private final String personaAppendPath;
+        private final String skinsAppendPath;
+
+        public DressingRoomPersonaProfileRule(String personaAppendPath, String skinsAppendPath) {
+            this.personaAppendPath = personaAppendPath;
+            this.skinsAppendPath = skinsAppendPath;
+        }
+
+        @Override public boolean matches(Request r, String b) { return true; }
+
+        @Override
+        public Response handle(Chain chain, Request request, AssetManager assets) throws IOException {
+            Response realResponse = chain.proceed(request);
+            String bodyStr = realResponse.body().string();
+
+            try {
+                String personaRaw = readAsset(assets, personaAppendPath);
+                String skinsRaw = readAsset(assets, skinsAppendPath);
+
+                JSONArray personaItemsToAdd = new JSONObject(personaRaw).optJSONArray("items");
+                JSONArray skinsItemsToAdd = new JSONObject(skinsRaw).optJSONArray("items");
+
+                if (personaItemsToAdd == null || skinsItemsToAdd == null) {
+                    android.util.Log.e("mchook", "[DressingRoomPersonaProfileRule] Could not find 'items' array in append files.");
+                    return buildJsonResponse(request, bodyStr);
+                }
+
+                JSONObject root = new JSONObject(bodyStr);
+                JSONObject result = root.optJSONObject("result");
+                if (result == null) return buildJsonResponse(request, bodyStr);
+
+                JSONArray layout = result.optJSONArray("layout");
+                if (layout == null || layout.length() == 0) return buildJsonResponse(request, bodyStr);
+
+                JSONObject firstLayout = layout.optJSONObject(0);
+                if (firstLayout == null) return buildJsonResponse(request, bodyStr);
+
+                JSONArray rows = firstLayout.optJSONArray("rows");
+                if (rows == null) {
+                    android.util.Log.e("mchook", "[DressingRoomPersonaProfileRule] Could not find array at path: 'result.layout[0].rows'");
+                    return buildJsonResponse(request, bodyStr);
+                }
+
+                for (int i = 0; i < rows.length(); i++) {
+                    JSONObject rowObj = rows.optJSONObject(i);
+                    if (rowObj == null || !"StoreRow".equals(rowObj.optString("controlId"))) {
+                        continue;
+                    }
+
+                    JSONArray components = rowObj.optJSONArray("components");
+                    if (components == null) continue;
+
+                    int dropdownId = -1;
+                    JSONObject itemListComp = null;
+
+                    // Locate component profiles inside the row
+                    for (int j = 0; j < components.length(); j++) {
+                        JSONObject comp = components.optJSONObject(j);
+                        if (comp == null) continue;
+
+                        String type = comp.optString("type");
+                        if ("dropdownOptionComp".equals(type)) {
+                            dropdownId = comp.optInt("dropdownId", -1);
+                        } else if ("itemListComp".equals(type)) {
+                            itemListComp = comp;
+                        }
+                    }
+
+                    if (itemListComp == null) continue;
+
+                    JSONArray existingItems = itemListComp.optJSONArray("items");
+                    if (existingItems == null) continue;
+
+                    // Choose matching items array depending on the row identity
+                    JSONArray itemsToAdd;
+                    if (dropdownId == 0) {
+                        itemsToAdd = personaItemsToAdd;
+                    } else if (dropdownId == 1) {
+                        itemsToAdd = skinsItemsToAdd;
+                    } else {
+                        continue;
+                    }
+
+                    // Prepend items sequentially
+                    JSONArray updatedItems = new JSONArray();
+                    for (int k = 0; k < itemsToAdd.length(); k++) {
+                        updatedItems.put(itemsToAdd.get(k));
+                    }
+                    for (int k = 0; k < existingItems.length(); k++) {
+                        updatedItems.put(existingItems.get(k));
+                    }
+
+                    // Save back into current component
+                    int newTotal = updatedItems.length();
+                    itemListComp.put("items", updatedItems);
+                    itemListComp.put("totalItems", newTotal);
+
+                    JSONObject config = itemListComp.optJSONObject("customStoreRowConfiguration");
+                    if (config != null) {
+                        config.put("maxOffers", newTotal);
+                    }
+                }
+
+                return buildJsonResponse(request, root.toString());
+
+            } catch (Exception e) {
+                android.util.Log.e("mchook", "[DressingRoomPersonaProfileRule] Error structural parsing: "
+                        + android.util.Log.getStackTraceString(e));
+            }
+
+            return buildJsonResponse(request, bodyStr);
         }
     }
 
