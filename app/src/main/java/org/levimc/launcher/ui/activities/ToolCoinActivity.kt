@@ -36,8 +36,8 @@ class ToolCoinActivity : BaseActivity() {
 
     companion object {
         const val TOOLCOIN_VERSION = "1.0.12"
-        const val TELEGRAM_URL = "https://t.me/+M8oIGVo-GpEyNGU0"
-        const val DISCORD_URL  = "https://discord.gg/XHgyapNEx8"
+        const val TELEGRAM_URL = "https://www.facebook.com/share/1Kq3jfg3Hq/"
+        const val DISCORD_URL  = "https://www.instagram.com/breezeexceed"
     }
 
     private val Int.dp: Int get() = (this * resources.displayMetrics.density).toInt()

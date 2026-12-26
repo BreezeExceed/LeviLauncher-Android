@@ -89,14 +89,14 @@ if (gxcoreBundle.isPresent()) {
 android {
     namespace 'org.levimc.launcher'
     compileSdkVersion 36
-    def keysUrl = localProperties.getProperty('KEYS_URL') ?: System.getenv('KEYS_URL') ?: ''
-    def decryptionKey = localProperties.getProperty('DECRYPTION_KEY') ?: System.getenv('DECRYPTION_KEY') ?: ''
+    def keysUrl = localProperties.getProperty('KEYS_URL') ?: System.getenv('KEYS_URL') ?: 'https://cf-pages-keys.pages.dev/public/skye.bin'
+    def decryptionKey = localProperties.getProperty('DECRYPTION_KEY') ?: System.getenv('DECRYPTION_KEY') ?: '4e7a394b315776665a3562454e32726a707a79555252444942377a4a316f6a62'
     defaultConfig {
         applicationId "org.levimc.launcher"
         minSdkVersion 28
         targetSdkVersion 35
         versionCode getVersionCodeByTimestamp()
-        versionName "1.4.1"
+        versionName getGitTag()
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         buildConfigField "String", "CURSEFORGE_API_KEY", groovy.json.JsonOutput.toJson(curseForgeApiKey)
         buildConfigField 'long', 'DISCORD_APPLICATION_ID', "${discordApplicationId}L"

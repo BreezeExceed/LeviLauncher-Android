@@ -896,8 +896,8 @@
     <string name="filter_emotes">Emotes</string>
     <string name="injecting">injecting</string>
     <string name="toolcoin_version">\u0020%s</string>
-    <string name="telegram">Telegram</string>
-    <string name="discord">Discord</string>
+    <string name="telegram">Facebook</string>
+    <string name="discord">Instagram</string>
 
     <!-- Navigation Bar -->
     <string name="nav_launch">Launch</string>
