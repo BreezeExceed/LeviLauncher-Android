@@ -185,7 +185,7 @@ public class ApkUtils {
                     copied += count;
                     if (callback != null) callback.onBytesExtracted(count);
                 }
-                NativeImageGuard.processIfNeeded(outFile);
+                NativeImageGuard.processIfNeeded(staged);
             }
             if (copied == 0 || (entry.getSize() >= 0 && copied != entry.getSize())) {
                 throw new IOException("Incomplete native library: " + entry.getName());
