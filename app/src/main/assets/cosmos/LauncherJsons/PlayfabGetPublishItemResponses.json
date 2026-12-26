@@ -272,10 +272,6 @@
     "response": "Persona\\SpinOffCapes\\HammerCape.json"
   },
   {
-    "uuid": "2de148de-3196-4dac-8e2a-a28e589da380",
-    "response": "Persona\\SpinOffCapes\\HeroCape.json"
-  },
-  {
     "uuid": "1a20c9bd-838b-4dad-b1b0-4e93a66b5fad",
     "response": "Persona\\SpinOffCapes\\IceologerCape.json"
   },
@@ -290,6 +286,10 @@
   {
     "uuid": "1bcf2c21-652e-4ae4-9af2-630968571130",
     "response": "Persona\\SpinOffCapes\\MysteryCape.json"
+  },
+  {
+    "uuid": "d7d25b6c-2d13-4c21-b90d-461fd3f6677b",
+    "response": "Persona\\SpinOffCapes\\NacreousCape.json"
   },
   {
     "uuid": "a04cbd2c-fc46-452a-ad9a-b6aaa24b6a87",
@@ -312,16 +312,52 @@
     "response": "Persona\\SpinOffCapes\\SinisterCape.json"
   },
   {
+    "uuid": "7573cbfd-e733-4f31-92db-788d8b9449d7",
+    "response": "Persona\\SpinOffCapes\\SliceSlayerCape.json"
+  },
+  {
     "uuid": "a22db560-6235-4171-a286-5f86f5077bff",
     "response": "Persona\\SpinOffCapes\\SoulCape.json"
+  },
+  {
+    "uuid": "6e51860c-f70c-4c87-b7e5-1cd1ac2143df",
+    "response": "Persona\\SpinOffCapes\\SpecialCape.json"
   },
   {
     "uuid": "1a3f66b4-a66b-4a44-bb79-d795ca40bbf7",
     "response": "Persona\\SpinOffCapes\\TurtleShellCape.json"
   },
   {
-    "uuid": "435b2432-cea9-40cc-a488-995d78cded05",
-    "response": "Persona\\SpinOffCapes\\TwistedCape.json"
+    "uuid": "4329d8af-a6aa-4452-9ef7-fc6c205db185",
+    "response": "Persona\\BedrockCosmosCapes\\BedrockCosmosCape.json"
+  },
+  {
+    "uuid": "6c563694-28b8-4c33-bb47-af78b460758a",
+    "response": "Persona\\BedrockCosmosCapes\\BedrockCosmosClassicCape.json"
+  },
+  {
+    "uuid": "e43f2e0f-d5da-480e-80a8-d91e9a30c3e3",
+    "response": "Persona\\BedrockCosmosCapes\\Halloween2026Cape.json"
+  },
+  {
+    "uuid": "a25508e2-66c7-4fd9-890f-7d3dfeb17e1b",
+    "response": "Persona\\BedrockCosmosCapes\\1KMilestoneCape.json"
+  },
+  {
+    "uuid": "a0d2d546-3432-4b2d-964e-ef61247ffff3",
+    "response": "Persona\\BedrockCosmosCapes\\5KMilestoneCape.json"
+  },
+  {
+    "uuid": "348d4385-03fc-4392-8ee6-6fb47287e062",
+    "response": "Persona\\BedrockCosmosCapes\\10KMilestoneCape.json"
+  },
+  {
+    "uuid": "f39fb836-63c6-4c54-bfac-f67d511d0a98",
+    "response": "Persona\\BedrockCosmosCapes\\50KMilestoneCape.json"
+  },
+  {
+    "uuid": "c65008ae-9c2b-4f22-8bd3-61278122db60",
+    "response": "Persona\\BedrockCosmosCapes\\100KMilestoneCape.json"
   },
   {
     "uuid": "5bba5540-377b-4ec2-9633-4551c4e82e37",
@@ -548,6 +584,10 @@
     "response": "Persona\\CreatorCapes\\BionicBen\\Scythe_cape.json"
   },
   {
+    "uuid": "1b8b7aa2-a45a-4c96-8e3e-701c34421631",
+    "response": "Persona\\CreatorCapes\\BionicBen\\SpicewoodCape.json"
+  },
+  {
     "uuid": "420d9136-8916-4253-bcd1-ad6a45c983cc",
     "response": "Persona\\CreatorCapes\\BionicBen\\SunsetCape.json"
   },
@@ -640,8 +680,64 @@
     "response": "Persona\\CreatorCapes\\NAC\\MCCYellowYaksCape.json"
   },
   {
+    "uuid": "1688b041-9970-4f49-878b-5e47b8282e0c",
+    "response": "Persona\\CreatorCapes\\Oxynix\\OxynixCape.json"
+  },
+  {
+    "uuid": "182de6eb-f5a4-4df3-b98b-46e619bb33ff",
+    "response": "Persona\\CreatorCapes\\Oxynix\\SenyawaCactusCape.json"
+  },
+  {
+    "uuid": "f6b11332-dcbe-4bf8-a1e6-32c85e87ea6f",
+    "response": "Persona\\CreatorCapes\\Oxynix\\SenyawaDragonCape.json"
+  },
+  {
+    "uuid": "65ea5b25-a2d9-48d8-bd7e-a65d75105c2e",
+    "response": "Persona\\CreatorCapes\\Oxynix\\SenyawaFoxCape.json"
+  },
+  {
+    "uuid": "5d9eb275-cc12-4a76-ad5e-48f93004fc3b",
+    "response": "Persona\\CreatorCapes\\Oxynix\\SenyawaHeartBlueCape.json"
+  },
+  {
+    "uuid": "17fe35c6-966f-4305-a965-1fee8315e771",
+    "response": "Persona\\CreatorCapes\\Oxynix\\SenyawaHeartCape.json"
+  },
+  {
+    "uuid": "98c1e5ba-aadd-4d0b-aa07-9f1b6bb1e5ea",
+    "response": "Persona\\CreatorCapes\\Oxynix\\SenyawaHeartOrangeCape.json"
+  },
+  {
+    "uuid": "f936f593-85be-4a34-9ae6-6efcef4716f5",
+    "response": "Persona\\CreatorCapes\\Oxynix\\SenyawaHeartRedCape.json"
+  },
+  {
+    "uuid": "7740cc30-0adb-461e-82bd-718e3d0b6d39",
+    "response": "Persona\\CreatorCapes\\Oxynix\\SenyawaHeartWhiteCape.json"
+  },
+  {
+    "uuid": "1cd2c513-252a-4a14-8631-88151f0cf380",
+    "response": "Persona\\CreatorCapes\\Oxynix\\SenyawaHeartYellowCape.json"
+  },
+  {
+    "uuid": "2901ec11-7baf-4d1e-a9fc-38e62b235c09",
+    "response": "Persona\\CreatorCapes\\Oxynix\\SenyawaSunCape.json"
+  },
+  {
+    "uuid": "0a5cc767-cd78-40ee-8d2c-6cd254372dfb",
+    "response": "Persona\\CreatorCapes\\Oxynix\\SenyawaSunglassesCape.json"
+  },
+  {
+    "uuid": "e2614418-a9dc-46f2-a207-ba62c0a098f5",
+    "response": "Persona\\CreatorCapes\\Oxynix\\SenyawaTVCape.json"
+  },
+  {
     "uuid": "88b7ad01-d26b-4b03-aee4-d0f15db6181b",
     "response": "Persona\\CreatorCapes\\Sability\\SabilityCape.json"
+  },
+  {
+    "uuid": "ebc1d202-4951-4e72-84d3-90c9e5e1c826",
+    "response": "Persona\\CreatorCapes\\Sability\\AuroraBorealisCape.json"
   },
   {
     "uuid": "9ebb516e-b275-4652-a1e1-c66452d45227",
@@ -678,6 +774,10 @@
   {
     "uuid": "68f1ff9b-d021-4f31-ae50-d040eaf7fe44",
     "response": "Persona\\CreatorCapes\\Sability\\ElementalWindCape.json"
+  },
+  {
+    "uuid": "993be541-63ae-45d5-830b-4aba8a58b774",
+    "response": "Persona\\CreatorCapes\\Sability\\FractureCape.json"
   },
   {
     "uuid": "efbbb230-9cdd-49ac-9103-1c305eecefac",
@@ -1207,6 +1307,15 @@
     "uuid": "48d3ae91-5066-40f1-83f6-0a9d56166eff",
     "response": "Persona\\CustomCapes\\Essential\\EssentialPrideCape2.json"
   },
+  // Emotes
+  {
+    "uuid": "11d1f763-b818-4485-afc1-93c2c3a29533",
+    "response": "Persona\\Emotes\\CapeFlex.json"
+  },
+  {
+    "uuid": "93a604f9-252b-4222-92c9-17dab54cf0f3",
+    "response": "Persona\\Emotes\\SpinningShowcase.json"
+  },
   // Skin Packs
   {
     "uuid": "8e78a44d-0c1f-4ce2-826b-8bbc555012de",
@@ -1394,16 +1503,28 @@
     "response": "SkinPacks\\Creators\\BionicBen\\Binary_6thBirthdaySkinPack.json"
   },
   {
-    "uuid": "aa0b65fd-8cfe-43dc-a7c0-c306757fe1a3",
-    "response": "SkinPacks\\Creators\\BionicBen\\Binary_Deadmau5SkinPack.json"
-  },
-  {
     "uuid": "aa8a18de-f2b0-40be-bc70-c4cd9dd6ae62",
     "response": "SkinPacks\\Creators\\BionicBen\\Binary_BionicBenSkinPack.json"
   },
   {
+    "uuid": "aa0b65fd-8cfe-43dc-a7c0-c306757fe1a3",
+    "response": "SkinPacks\\Creators\\BionicBen\\Binary_Deadmau5SkinPack.json"
+  },
+  {
+    "uuid": "57f456c7-5ffc-481f-909e-abb3562906c8",
+    "response": "SkinPacks\\Creators\\BionicBen\\Binary_HalloRemixSkinPack.json"
+  },
+  {
     "uuid": "0ce8d2eb-d178-4ae9-8060-00fd9714c93b",
     "response": "SkinPacks\\Creators\\BionicBen\\Binary_ProjectStarSkinPack.json"
+  },
+  {
+    "uuid": "f708ffdc-8551-4c19-a8d9-53dba4a9edab",
+    "response": "SkinPacks\\Creators\\Exports\\Binary_EHC1.json"
+  },
+  {
+    "uuid": "69a4db1a-473e-4f26-8b18-1ec8354b78cc",
+    "response": "SkinPacks\\Creators\\Exports\\Binary_EHC2.json"
   },
   {
     "uuid": "22688cde-3822-4bd8-9638-625713ba4dfd",
@@ -1485,5 +1606,10 @@
   {
     "uuid": "be094038-1e9b-42ca-b849-7c6345f2be50",
     "response": "Other\\CapePhysics\\Binary_CapePhysics.json"
+  },
+  // Enchanted Capes
+  {
+    "uuid": "9b664e31-abc5-4d65-b99a-2515e87df717",
+    "response": "Other\\EnchantedCapes\\Binary_EnchantedCapes.json"
   }
 ]

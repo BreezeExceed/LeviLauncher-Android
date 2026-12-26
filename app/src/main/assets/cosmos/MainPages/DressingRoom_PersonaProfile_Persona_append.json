@@ -14,6 +14,113 @@
       },
       "thumbnailPreviewOnly": true,
       "id": "00000000-0000-0000-0000-000000000001",
+      "flags": [],
+      "contentType": "PersonaDurable",
+      "title": "Bedrock Cosmos Cape",
+      "creatorName": "Bedrock Cosmos",
+      "thumbnail": {
+        "tag": "Thumbnail",
+        "type": "Thumbnail",
+        "url": "https://capes.bedrock-cosmos.app/icons/BedrockCosmosCapes/BedrockCosmosCape.png",
+        "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/BedrockCosmosCapes/BedrockCosmosCape.png"
+      },
+      "price": {
+        "listPrice": 0,
+        "realmsInfo": {
+          "inRealmsPlus": false
+        },
+        "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+        "virtualCurrencyType": "Minecoin"
+      },
+      "pieceType": "persona_capes",
+      "rarity": "legendary",
+      "ownership": "NotOwned",
+      "packType": "Persona",
+      "packIdentity": [
+        {
+          "type": "persona_piece",
+          "uuid": "3b6b657b-fa67-4104-88f0-cfb566cb8956",
+          "version": "1.0.0"
+        }
+      ],
+      "startDate": "2026-10-06T19:31:01Z",
+      "namedLinksToInfoMap": {
+        "dr.persona_creator_page": {
+          "linksTo": "DressingRoom_Capes",
+          "linkType": "external",
+          "displayType": "store_layout.character_creator_screen",
+          "navigateInPlace": false
+        }
+      }
+    },
+    {
+      "linksTo": "DressingRoom_Capes",
+      "linksToInfo": {
+        "linksTo": "DressingRoom_Capes",
+        "linkType": "pageId",
+        "displayType": "store_layout.character_creator_screen",
+        "screenTitle": {
+          "value": "profileScreen.Header",
+          "replacements": []
+        },
+        "navigateInPlace": false
+      },
+      "thumbnailPreviewOnly": true,
+      "id": "00000000-0000-0000-0000-000000000002",
+      "flags": ["New"],
+      "contentType": "PersonaDurable",
+      "title": "100K Milestone Cape",
+      "description": "§",
+      "creatorName": "Bedrock Cosmos",
+      "thumbnail": {
+        "tag": "Thumbnail",
+        "type": "Thumbnail",
+        "url": "https://capes.bedrock-cosmos.app/icons/BedrockCosmosCapes/100KMilestoneCape.png",
+        "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/BedrockCosmosCapes/100KMilestoneCape.png"
+      },
+      "price": {
+        "listPrice": 0,
+        "realmsInfo": {
+          "inRealmsPlus": false
+        },
+        "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+        "virtualCurrencyType": "Minecoin"
+      },
+      "pieceType": "persona_capes",
+      "rarity": "rare",
+      "ownership": "Purchased",
+      "packType": "Persona",
+      "packIdentity": [
+        {
+          "type": "persona_piece",
+          "uuid": "1c83b23f-659c-4ec6-b0e8-f133492131c7",
+          "version": "1.0.0"
+        }
+      ],
+      "startDate": "2026-11-07T20:53:53Z",
+      "namedLinksToInfoMap": {
+        "dr.persona_creator_page": {
+          "linksTo": "DressingRoom_Capes",
+          "linkType": "external",
+          "displayType": "store_layout.character_creator_screen",
+          "navigateInPlace": false
+        }
+      }
+    },
+    {
+      "linksTo": "DressingRoom_Capes",
+      "linksToInfo": {
+        "linksTo": "DressingRoom_Capes",
+        "linkType": "pageId",
+        "displayType": "store_layout.character_creator_screen",
+        "screenTitle": {
+          "value": "profileScreen.Header",
+          "replacements": []
+        },
+        "navigateInPlace": false
+      },
+      "thumbnailPreviewOnly": true,
+      "id": "00000000-0000-0000-0000-000000000003",
       "contentType": "PersonaDurable",
       "title": "Minecon 2011 Cape",
       "creatorName": "Minecraft",
@@ -65,7 +172,7 @@
         "navigateInPlace": false
       },
       "thumbnailPreviewOnly": true,
-      "id": "00000000-0000-0000-0000-000000000002",
+      "id": "00000000-0000-0000-0000-000000000004",
       "contentType": "PersonaDurable",
       "title": "Mojang Cape",
       "creatorName": "Minecraft",
@@ -117,59 +224,7 @@
         "navigateInPlace": false
       },
       "thumbnailPreviewOnly": true,
-      "id": "00000000-0000-0000-0000-000000000003",
-      "contentType": "PersonaDurable",
-      "title": "Crafter Cape",
-      "creatorName": "Minecraft",
-      "thumbnail": {
-        "tag": "Thumbnail",
-        "type": "Thumbnail",
-        "url": "https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/c2ebca1e-4951-4957-8b78-d64073838a98/crafter_cape_Thumbnail_0.png",
-        "urlWithResolution": "https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/c2ebca1e-4951-4957-8b78-d64073838a98/crafter_cape_Thumbnail_0.png?width=800&height=450"
-      },
-      "price": {
-        "listPrice": 0,
-        "realmsInfo": {
-          "inRealmsPlus": false
-        },
-        "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
-        "virtualCurrencyType": "Minecoin"
-      },
-      "pieceType": "persona_capes",
-      "rarity": "legendary",
-      "ownership": "NotOwned",
-      "packType": "Persona",
-      "packIdentity": [
-        {
-          "type": "persona_piece",
-          "uuid": "6f9ff976-a1a3-0b9a-118c-7604320381ef",
-          "version": "1.1.0"
-        }
-      ],
-      "startDate": "2025-10-25T12:00:00Z",
-      "namedLinksToInfoMap": {
-        "dr.persona_creator_page": {
-          "linksTo": "DressingRoom_Capes",
-          "linkType": "external",
-          "displayType": "store_layout.character_creator_screen",
-          "navigateInPlace": false
-        }
-      }
-    },
-    {
-      "linksTo": "DressingRoom_Capes",
-      "linksToInfo": {
-        "linksTo": "DressingRoom_Capes",
-        "linkType": "pageId",
-        "displayType": "store_layout.character_creator_screen",
-        "screenTitle": {
-          "value": "profileScreen.Header",
-          "replacements": []
-        },
-        "navigateInPlace": false
-      },
-      "thumbnailPreviewOnly": true,
-      "id": "00000000-0000-0000-0000-000000000004",
+      "id": "00000000-0000-0000-0000-000000000005",
       "contentType": "PersonaDurable",
       "title": "Moonlight Trail Cape",
       "creatorName": "Minecraft",
@@ -221,69 +276,16 @@
         "navigateInPlace": false
       },
       "thumbnailPreviewOnly": true,
-      "id": "00000000-0000-0000-0000-000000000005",
+      "id": "00000000-0000-0000-0000-000000000006",
       "flags": [],
       "contentType": "PersonaDurable",
-      "title": "Hero Cape",
-      "creatorName": "Minecraft Dungeons",
+      "title": "Aurora Cape",
+      "creatorName": "Minecraft",
       "thumbnail": {
         "tag": "Thumbnail",
         "type": "Thumbnail",
-        "url": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeons/HeroCape.png",
-        "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeons/HeroCape.png?width=800&height=450"
-      },
-      "price": {
-        "listPrice": 0,
-        "realmsInfo": {
-          "inRealmsPlus": false
-        },
-        "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
-        "virtualCurrencyType": "Minecoin"
-      },
-      "pieceType": "persona_capes",
-      "rarity": "uncommon",
-      "ownership": "NotOwned",
-      "packType": "Persona",
-      "packIdentity": [
-        {
-          "type": "persona_piece",
-          "uuid": "889363ae-e3b7-442e-8a8d-aec1bc5bbb53",
-          "version": "1.0.0"
-        }
-      ],
-      "startDate": "2025-10-25T12:00:00Z",
-      "namedLinksToInfoMap": {
-        "dr.persona_creator_page": {
-          "linksTo": "DressingRoom_Capes",
-          "linkType": "external",
-          "displayType": "store_layout.character_creator_screen",
-          "navigateInPlace": false
-        }
-      }
-    },
-    {
-      "linksTo": "DressingRoom_Capes",
-      "linksToInfo": {
-        "linksTo": "DressingRoom_Capes",
-        "linkType": "pageId",
-        "displayType": "store_layout.character_creator_screen",
-        "screenTitle": {
-          "value": "profileScreen.Header",
-          "replacements": []
-        },
-        "navigateInPlace": false
-      },
-      "thumbnailPreviewOnly": true,
-      "id": "00000000-0000-0000-0000-000000000006",
-      "flags": ["New"],
-      "contentType": "PersonaDurable",
-      "title": "Corrupted Creeper Cape",
-      "creatorName": "Minecraft Dungeons II",
-      "thumbnail": {
-        "tag": "Thumbnail",
-        "type": "Thumbnail",
-        "url": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeonsII/CorruptedCreeperCape.png",
-        "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeonsII/CorruptedCreeperCape.png?width=800&height=450"
+        "url": "https://content2.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/f63769ee-815e-43fa-8ebb-f1df69f08f65/aurora_cape_Thumbnail_0.png",
+        "urlWithResolution": "https://content2.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/f63769ee-815e-43fa-8ebb-f1df69f08f65/aurora_cape_Thumbnail_0.png?width=800&height=450"
       },
       "price": {
         "listPrice": 0,
@@ -300,11 +302,11 @@
       "packIdentity": [
         {
           "type": "persona_piece",
-          "uuid": "977936d8-5377-4e58-ac61-1f959f4d1c8a",
-          "version": "1.0.0"
+          "uuid": "b714eea5-bc07-f508-3b67-91669e55696a",
+          "version": "1.1.0"
         }
       ],
-      "startDate": "2026-08-26T21:54:15Z",
+      "startDate": "2026-09-29T06:00:00Z",
       "namedLinksToInfoMap": {
         "dr.persona_creator_page": {
           "linksTo": "DressingRoom_Capes",
@@ -328,15 +330,15 @@
       },
       "thumbnailPreviewOnly": true,
       "id": "00000000-0000-0000-0000-000000000007",
-      "flags": ["New"],
+      "flags": [],
       "contentType": "PersonaDurable",
-      "title": "Emerald Cape",
-      "creatorName": "JakeMCPE",
+      "title": "Hero Cape",
+      "creatorName": "Minecraft Dungeons",
       "thumbnail": {
         "tag": "Thumbnail",
         "type": "Thumbnail",
-        "url": "https://capes.bedrock-cosmos.app/icons/EmeraldCape.png",
-        "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/EmeraldCape.png?width=800&height=450"
+        "url": "https://content1.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/9780565a-06ac-471d-9377-a6f20831277c/hero_cape_Thumbnail_0.png",
+        "urlWithResolution": "https://content1.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/9780565a-06ac-471d-9377-a6f20831277c/hero_cape_Thumbnail_0.png?width=800&height=450"
       },
       "price": {
         "listPrice": 0,
@@ -347,17 +349,17 @@
         "virtualCurrencyType": "Minecoin"
       },
       "pieceType": "persona_capes",
-      "rarity": "common",
+      "rarity": "legendary",
       "ownership": "NotOwned",
       "packType": "Persona",
       "packIdentity": [
         {
           "type": "persona_piece",
-          "uuid": "46d73d7b-08ac-4ad1-9df7-c1961b782366",
-          "version": "1.0.0"
+          "uuid": "6f1ad6cf-928e-43e5-a2a4-b599dcd1a9c3",
+          "version": "1.1.0"
         }
       ],
-      "startDate": "2025-10-25T12:00:00Z",
+      "startDate": "2026-09-28T15:00:00Z",
       "namedLinksToInfoMap": {
         "dr.persona_creator_page": {
           "linksTo": "DressingRoom_Capes",
@@ -383,14 +385,13 @@
       "id": "00000000-0000-0000-0000-000000000008",
       "flags": ["New"],
       "contentType": "PersonaDurable",
-      "title": "Slime Cape",
-      "description": "§",
-      "creatorName": "MinecraftCapes",
+      "title": "Snow Golem Cape",
+      "creatorName": "Minecraft",
       "thumbnail": {
         "tag": "Thumbnail",
         "type": "Thumbnail",
-        "url": "https://capes.bedrock-cosmos.app/icons/SlimeCape.png",
-        "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/SlimeCape.png"
+        "url": "https://content1.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/277cb906-28a6-43f6-ab64-f2739a5d4f0d/snow_golem_Thumbnail_0.png",
+        "urlWithResolution": "https://content1.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/277cb906-28a6-43f6-ab64-f2739a5d4f0d/snow_golem_Thumbnail_0.png?width=800&height=450"
       },
       "price": {
         "listPrice": 0,
@@ -401,17 +402,17 @@
         "virtualCurrencyType": "Minecoin"
       },
       "pieceType": "persona_capes",
-      "rarity": "common",
-      "ownership": "Purchased",
+      "rarity": "legendary",
+      "ownership": "NotOwned",
       "packType": "Persona",
       "packIdentity": [
         {
           "type": "persona_piece",
-          "uuid": "47545ffd-4714-4750-83ae-f03963f828ca",
+          "uuid": "0b739d24-eb36-4d54-b926-6ddefde7c7fa",
           "version": "1.0.0"
         }
       ],
-      "startDate": "2025-10-25T12:00:00Z",
+      "startDate": "2026-11-30T12:00:32Z",
       "namedLinksToInfoMap": {
         "dr.persona_creator_page": {
           "linksTo": "DressingRoom_Capes",
@@ -422,28 +423,28 @@
       }
     },
     {
-      "linksTo": "PersonaCreatorPage_master_player_account!BionicBen",
+      "linksTo": "PersonaCreatorPage_master_player_account!Oxynix",
       "linksToInfo": {
-        "linksTo": "PersonaCreatorPage_master_player_account!BionicBen",
+        "linksTo": "PersonaCreatorPage_master_player_account!Oxynix",
         "linkType": "external",
         "displayType": "store_layout.character_creator_screen",
         "screenTitle": {
-          "value": "BionicBen",
+          "value": "Oxynix",
           "replacements": []
         },
         "navigateInPlace": false
       },
       "thumbnailPreviewOnly": true,
       "id": "00000000-0000-0000-0000-000000000009",
-      "flags": ["New"],
+      "flags": [],
       "contentType": "PersonaDurable",
-      "title": "Sunset Cape",
-      "creatorName": "BionicBen",
+      "title": "Senyawa Heart Cape",
+      "creatorName": "Oxynix",
       "thumbnail": {
         "tag": "Thumbnail",
         "type": "Thumbnail",
-        "url": "https://capes.bedrock-cosmos.app/icons/CreatorCapes/BionicBen/SunsetCape.png",
-        "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/CreatorCapes/BionicBen/SunsetCape.png?width=800&height=450"
+        "url": "https://capes.bedrock-cosmos.app/icons/CreatorCapes/Oxynix/SenyawaHeartCape.png",
+        "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/CreatorCapes/Oxynix/SenyawaHeartCape.png?width=800&height=450"
       },
       "price": {
         "listPrice": 0,
@@ -460,14 +461,14 @@
       "packIdentity": [
         {
           "type": "persona_piece",
-          "uuid": "106b446b-faf1-40fd-a9ec-e9b5cd5ca19d",
+          "uuid": "52a2bd67-b2c0-4948-bf56-1812223fe8bf",
           "version": "1.0.0"
         }
       ],
-      "startDate": "2025-10-25T12:00:00Z",
+      "startDate": "2026-10-20T21:39:45Z",
       "namedLinksToInfoMap": {
         "dr.persona_creator_page": {
-          "linksTo": "PersonaCreatorPage_master_player_account!BionicBen",
+          "linksTo": "PersonaCreatorPage_master_player_account!Oxynix",
           "linkType": "external",
           "displayType": "store_layout.character_creator_screen",
           "navigateInPlace": false
@@ -475,28 +476,28 @@
       }
     },
     {
-      "linksTo": "PersonaCreatorPage_master_player_account!Wizardry",
+      "linksTo": "PersonaCreatorPage_master_player_account!Sability",
       "linksToInfo": {
-        "linksTo": "PersonaCreatorPage_master_player_account!Wizardry",
+        "linksTo": "PersonaCreatorPage_master_player_account!Sability",
         "linkType": "external",
         "displayType": "store_layout.character_creator_screen",
         "screenTitle": {
-          "value": "Wizardry",
+          "value": "Sability",
           "replacements": []
         },
         "navigateInPlace": false
       },
       "thumbnailPreviewOnly": true,
       "id": "00000000-0000-0000-0000-000000000010",
-      "flags": ["New"],
+      "flags": [],
       "contentType": "PersonaDurable",
-      "title": "Torii Gate Cape",
-      "creatorName": "Wizardry",
+      "title": "Fracture Cape",
+      "creatorName": "Sability",
       "thumbnail": {
         "tag": "Thumbnail",
         "type": "Thumbnail",
-        "url": "https://capes.bedrock-cosmos.app/icons/CreatorCapes/Wizardry/ToriiGateCape.png",
-        "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/CreatorCapes/Wizardry/ToriiGateCape.png?width=800&height=450"
+        "url": "https://capes.bedrock-cosmos.app/icons/CreatorCapes/Sability/FractureCape.png",
+        "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/CreatorCapes/Sability/FractureCape.png?width=800&height=450"
       },
       "price": {
         "listPrice": 0,
@@ -513,14 +514,14 @@
       "packIdentity": [
         {
           "type": "persona_piece",
-          "uuid": "3fb96d37-4413-48fb-a9a3-84c7170378fa",
+          "uuid": "0583eb6e-53f5-4298-9d1d-68c0f26fb2a2",
           "version": "1.0.0"
         }
       ],
-      "startDate": "2025-10-25T12:00:00Z",
+      "startDate": "2026-10-20T22:16:37Z",
       "namedLinksToInfoMap": {
         "dr.persona_creator_page": {
-          "linksTo": "PersonaCreatorPage_master_player_account!Wizardry",
+          "linksTo": "PersonaCreatorPage_master_player_account!Sability",
           "linkType": "external",
           "displayType": "store_layout.character_creator_screen",
           "navigateInPlace": false

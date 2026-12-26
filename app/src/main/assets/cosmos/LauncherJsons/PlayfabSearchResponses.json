@@ -205,8 +205,20 @@
     "response": "SkinPacks\\Creators\\BionicBen\\Search_Deadmau5SkinPack.json"
   },
   {
+    "uuid": "e60ba27d-9235-49c5-93be-6f7895a500a3",
+    "response": "SkinPacks\\Creators\\BionicBen\\Search_HalloRemixSkinPack.json"
+  },
+  {
     "uuid": "a8822913-5c64-4a73-bf8b-b1713a4434b2",
     "response": "SkinPacks\\Creators\\BionicBen\\Search_ProjectStarSkinPack.json"
+  },
+  {
+    "uuid": "d57ce1b4-4145-44d0-853f-0c89850cde22",
+    "response": "SkinPacks\\Creators\\Exports\\Search_EHC1.json"
+  },
+  {
+    "uuid": "2b514a67-08cf-404c-8337-130f9c14cc28",
+    "response": "SkinPacks\\Creators\\Exports\\Search_EHC2.json"
   },
   {
     "uuid": "51bb5ca4-77b9-4e9d-8c90-992b61d94c0d",
@@ -288,5 +300,10 @@
   {
     "uuid": "7b5cac88-d90d-483f-8e4e-e4e1aaa47787",
     "response": "Other\\CapePhysics\\Search_CapePhysics.json"
+  },
+  // Enchanted Capes
+  {
+    "uuid": "fb99a701-b723-495a-853d-dd0cf859add6",
+    "response": "Other\\EnchantedCapes\\Search_EnchantedCapes.json"
   }
 ]

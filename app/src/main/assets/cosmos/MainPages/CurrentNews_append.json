@@ -1,14 +1,14 @@
 {
-  "id": "c8764fa5-19a6-4dd8-969e-d6d8fa6f5223",
-  "instanceId": "c8764fa5-19a6-4dd8-969e-d6d8fa6f5223",
+  "id": "fc62b507-25f3-4bac-8678-834b0b1298ac",
+  "instanceId": "fc62b507-25f3-4bac-8678-834b0b1298ac",
   "surface": "InboxMessage",
-  "template": "ContentListNoCTA",
-  "header": "The Corrupted Creeper Cape is Coming!",
-  "body": "The Corrupted Creeper Cape will soon be available to earn online for Minecraft Dungeons II to commemorate gamescom 2026! The cape is also available to use now in Bedrock Cosmos. Be sure to check it out!",
+  "template": "HeroImageCTA",
+  "header": "New Minecraft Dungeons II capes are coming!",
+  "body": "The Nacreous and Snow Golem Capes have been revealed for Minecraft Dungeons II! These capes are expected to release on December 1st, 2026 in the upcoming The Humblers Awaken DLC.\n\nBoth of these capes are now available to use in Bedrock Cosmos as well!",
   "images": {
     "Primary": {
-      "id": "55c7c3cd-b9a0-4ee6-a77d-51db53bb6a5e",
-      "url": "https://bedrock-cosmos.app/thumbnails/News/News_2026-08-26.png"
+      "id": "3616aff2-47bf-49f8-8f91-700a4c5f2625",
+      "url": "http://bedrock-cosmos.app/thumbnails/News/News_2026-11-15.png"
     }
   },
   "buttons": {
@@ -16,44 +16,27 @@
       "text": "Dismiss",
       "action": "Dismiss",
       "link": "",
-      "description": ""
+      "description": "",
+      "saleBanner": ""
     }
   },
-  "reportId": "YTYzZGY5ODUtMmQzOC00MDJkLWJjNjItNjFjNzBiNTM0ZWNk",
+  "reportId": "MjZmYWViN2MtYTQ0Yi00NDg1LTgzZmUtOThmNGZhY2M5OTcx",
   "isControl": false,
   "sender": "Bedrock Cosmos",
   "status": "Unread",
   "persistToInboxOnImpression": false,
   "inboxCategory": "BedrockCosmosNews",
-  "dateReceived": "2026-08-26T22:28:35.143Z",
+  "dateReceived": "2026-11-16T01:52:55.134Z",
   "itemList": [],
   "style": "Default",
   "messageTitles": [
     "BedrockVanilla"
   ],
   "associatedProducts": [],
-  "messageItemList": [
-    {
-      "button": {
-        "id": "703106e8-a075-4b96-9ab6-f93a42c5b54c",
-        "text": "Corrupted Creeper Cape",
-        "action": "External",
-        "link": "https://bedrock-cosmos.app/capes/?cape=703106e8-a075-4b96-9ab6-f93a42c5b54c",
-        "description": "By Minecraft Dungeons II"
-      },
-      "image": {
-        "id": "703106e8-a075-4b96-9ab6-f93a42c5b54c",
-        "url": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeonsII/CorruptedCreeperCape.png",
-        "imageSize": {
-          "height": 450,
-          "width": 450
-        }
-      }
-    }
-  ],
+  "messageItemList": [],
   "messageText": {
-    "header": "The Corrupted Creeper Cape is Coming!",
-    "body": "The Corrupted Creeper Cape will soon be available to earn online for Minecraft Dungeons II to commemorate gamescom 2026! The cape is also available to use now in Bedrock Cosmos. Be sure to check it out!"
+    "header": "New Minecraft Dungeons II capes are coming!",
+    "body": "The Nacreous and Snow Golem Capes have been revealed for Minecraft Dungeons II! These capes are expected to release on December 1st, 2026 in the upcoming The Humblers Awaken DLC.\n\nBoth of these capes are now available to use in Bedrock Cosmos as well!"
   },
   "versionConstraint": "",
   "launcherVersionConstraint": "",

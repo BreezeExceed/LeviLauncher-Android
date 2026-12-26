@@ -93,7 +93,11 @@
                   "style": {
                     "highlightColor": [],
                     "alignment": "Left",
-                    "textColor": [1.0, 1.0, 1.0],
+                    "textColor": [
+                      1.0,
+                      1.0,
+                      1.0
+                    ],
                     "font": "MinecraftTen",
                     "showBackground": false,
                     "showOutline": false,
@@ -102,7 +106,9 @@
                     "color": [],
                     "offerControlIdType": "None"
                   },
-                  "replacements": ["dr.categories.capes"]
+                  "replacements": [
+                    "dr.categories.capes"
+                  ]
                 },
                 "type": "headerComp",
                 "$type": "HeaderComponent"
@@ -140,6 +146,16 @@
                       }
                     ],
                     "startDate": "2026-05-01T05:13:54Z",
+                    "linksToInfo": {
+                      "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
+                      "linkType": "external",
+                      "displayType": "store_layout.character_creator_screen",
+                      "navigateInPlace": false,
+                      "screenTitle": {
+                        "value": "Spin-Off Capes",
+                        "replacements": []
+                      }
+                    },
                     "namedLinksToInfoMap": {
                       "dr.persona_creator_page": {
                         "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
@@ -184,6 +200,16 @@
                       }
                     ],
                     "startDate": "2026-05-01T05:14:45Z",
+                    "linksToInfo": {
+                      "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
+                      "linkType": "external",
+                      "displayType": "store_layout.character_creator_screen",
+                      "navigateInPlace": false,
+                      "screenTitle": {
+                        "value": "Spin-Off Capes",
+                        "replacements": []
+                      }
+                    },
                     "namedLinksToInfoMap": {
                       "dr.persona_creator_page": {
                         "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
@@ -228,6 +254,16 @@
                       }
                     ],
                     "startDate": "2026-05-01T05:15:32Z",
+                    "linksToInfo": {
+                      "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
+                      "linkType": "external",
+                      "displayType": "store_layout.character_creator_screen",
+                      "navigateInPlace": false,
+                      "screenTitle": {
+                        "value": "Spin-Off Capes",
+                        "replacements": []
+                      }
+                    },
                     "namedLinksToInfoMap": {
                       "dr.persona_creator_page": {
                         "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
@@ -272,6 +308,16 @@
                       }
                     ],
                     "startDate": "2026-05-01T05:17:31Z",
+                    "linksToInfo": {
+                      "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
+                      "linkType": "external",
+                      "displayType": "store_layout.character_creator_screen",
+                      "navigateInPlace": false,
+                      "screenTitle": {
+                        "value": "Spin-Off Capes",
+                        "replacements": []
+                      }
+                    },
                     "namedLinksToInfoMap": {
                       "dr.persona_creator_page": {
                         "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
@@ -316,6 +362,16 @@
                       }
                     ],
                     "startDate": "2026-05-01T05:18:15Z",
+                    "linksToInfo": {
+                      "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
+                      "linkType": "external",
+                      "displayType": "store_layout.character_creator_screen",
+                      "navigateInPlace": false,
+                      "screenTitle": {
+                        "value": "Spin-Off Capes",
+                        "replacements": []
+                      }
+                    },
                     "namedLinksToInfoMap": {
                       "dr.persona_creator_page": {
                         "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
@@ -360,6 +416,16 @@
                       }
                     ],
                     "startDate": "2026-05-01T05:19:24Z",
+                    "linksToInfo": {
+                      "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
+                      "linkType": "external",
+                      "displayType": "store_layout.character_creator_screen",
+                      "navigateInPlace": false,
+                      "screenTitle": {
+                        "value": "Spin-Off Capes",
+                        "replacements": []
+                      }
+                    },
                     "namedLinksToInfoMap": {
                       "dr.persona_creator_page": {
                         "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
@@ -404,6 +470,16 @@
                       }
                     ],
                     "startDate": "2026-05-01T05:19:58Z",
+                    "linksToInfo": {
+                      "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
+                      "linkType": "external",
+                      "displayType": "store_layout.character_creator_screen",
+                      "navigateInPlace": false,
+                      "screenTitle": {
+                        "value": "Spin-Off Capes",
+                        "replacements": []
+                      }
+                    },
                     "namedLinksToInfoMap": {
                       "dr.persona_creator_page": {
                         "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
@@ -448,6 +524,16 @@
                       }
                     ],
                     "startDate": "2026-05-01T05:21:36Z",
+                    "linksToInfo": {
+                      "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
+                      "linkType": "external",
+                      "displayType": "store_layout.character_creator_screen",
+                      "navigateInPlace": false,
+                      "screenTitle": {
+                        "value": "Spin-Off Capes",
+                        "replacements": []
+                      }
+                    },
                     "namedLinksToInfoMap": {
                       "dr.persona_creator_page": {
                         "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
@@ -492,6 +578,16 @@
                       }
                     ],
                     "startDate": "2026-05-01T05:22:55Z",
+                    "linksToInfo": {
+                      "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
+                      "linkType": "external",
+                      "displayType": "store_layout.character_creator_screen",
+                      "navigateInPlace": false,
+                      "screenTitle": {
+                        "value": "Spin-Off Capes",
+                        "replacements": []
+                      }
+                    },
                     "namedLinksToInfoMap": {
                       "dr.persona_creator_page": {
                         "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
@@ -536,6 +632,16 @@
                       }
                     ],
                     "startDate": "2026-05-01T05:36:43Z",
+                    "linksToInfo": {
+                      "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
+                      "linkType": "external",
+                      "displayType": "store_layout.character_creator_screen",
+                      "navigateInPlace": false,
+                      "screenTitle": {
+                        "value": "Spin-Off Capes",
+                        "replacements": []
+                      }
+                    },
                     "namedLinksToInfoMap": {
                       "dr.persona_creator_page": {
                         "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
@@ -580,50 +686,16 @@
                       }
                     ],
                     "startDate": "2026-05-01T05:56:26Z",
-                    "namedLinksToInfoMap": {
-                      "dr.persona_creator_page": {
-                        "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
-                        "linkType": "external",
-                        "displayType": "store_layout.character_creator_screen",
-                        "navigateInPlace": false,
-                        "screenTitle": {
-                          "value": "Spin-Off Capes",
-                          "replacements": []
-                        }
+                    "linksToInfo": {
+                      "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
+                      "linkType": "external",
+                      "displayType": "store_layout.character_creator_screen",
+                      "navigateInPlace": false,
+                      "screenTitle": {
+                        "value": "Spin-Off Capes",
+                        "replacements": []
                       }
-                    }
-                  },
-                  {
-                    "id": "2de148de-3196-4dac-8e2a-a28e589da380",
-                    "contentType": "PersonaDurable",
-                    "title": "Hero Cape",
-                    "creatorName": "Minecraft Dungeons",
-                    "thumbnail": {
-                      "tag": "Thumbnail",
-                      "type": "Thumbnail",
-                      "url": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeons/HeroCape.png",
-                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeons/HeroCape.png"
                     },
-                    "price": {
-                      "listPrice": 0,
-                      "realmsInfo": {
-                        "inRealmsPlus": false
-                      },
-                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
-                      "virtualCurrencyType": "Minecoin"
-                    },
-                    "pieceType": "persona_capes",
-                    "rarity": "uncommon",
-                    "ownership": "Purchased",
-                    "packType": "Persona",
-                    "packIdentity": [
-                      {
-                        "type": "persona_piece",
-                        "uuid": "efb8e959-a115-44a4-9cc5-eaa999e10e81",
-                        "version": "1.0.0"
-                      }
-                    ],
-                    "startDate": "2026-05-01T05:57:09Z",
                     "namedLinksToInfoMap": {
                       "dr.persona_creator_page": {
                         "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
@@ -668,6 +740,16 @@
                       }
                     ],
                     "startDate": "2026-05-01T05:58:44Z",
+                    "linksToInfo": {
+                      "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
+                      "linkType": "external",
+                      "displayType": "store_layout.character_creator_screen",
+                      "navigateInPlace": false,
+                      "screenTitle": {
+                        "value": "Spin-Off Capes",
+                        "replacements": []
+                      }
+                    },
                     "namedLinksToInfoMap": {
                       "dr.persona_creator_page": {
                         "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
@@ -712,6 +794,16 @@
                       }
                     ],
                     "startDate": "2026-05-01T05:59:49Z",
+                    "linksToInfo": {
+                      "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
+                      "linkType": "external",
+                      "displayType": "store_layout.character_creator_screen",
+                      "navigateInPlace": false,
+                      "screenTitle": {
+                        "value": "Spin-Off Capes",
+                        "replacements": []
+                      }
+                    },
                     "namedLinksToInfoMap": {
                       "dr.persona_creator_page": {
                         "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
@@ -756,6 +848,16 @@
                       }
                     ],
                     "startDate": "2026-05-01T06:02:57Z",
+                    "linksToInfo": {
+                      "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
+                      "linkType": "external",
+                      "displayType": "store_layout.character_creator_screen",
+                      "navigateInPlace": false,
+                      "screenTitle": {
+                        "value": "Spin-Off Capes",
+                        "replacements": []
+                      }
+                    },
                     "namedLinksToInfoMap": {
                       "dr.persona_creator_page": {
                         "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
@@ -800,6 +902,16 @@
                       }
                     ],
                     "startDate": "2026-05-01T06:03:35Z",
+                    "linksToInfo": {
+                      "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
+                      "linkType": "external",
+                      "displayType": "store_layout.character_creator_screen",
+                      "navigateInPlace": false,
+                      "screenTitle": {
+                        "value": "Spin-Off Capes",
+                        "replacements": []
+                      }
+                    },
                     "namedLinksToInfoMap": {
                       "dr.persona_creator_page": {
                         "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
@@ -844,6 +956,16 @@
                       }
                     ],
                     "startDate": "2026-05-01T06:04:09Z",
+                    "linksToInfo": {
+                      "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
+                      "linkType": "external",
+                      "displayType": "store_layout.character_creator_screen",
+                      "navigateInPlace": false,
+                      "screenTitle": {
+                        "value": "Spin-Off Capes",
+                        "replacements": []
+                      }
+                    },
                     "namedLinksToInfoMap": {
                       "dr.persona_creator_page": {
                         "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
@@ -888,6 +1010,16 @@
                       }
                     ],
                     "startDate": "2026-05-01T06:04:35Z",
+                    "linksToInfo": {
+                      "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
+                      "linkType": "external",
+                      "displayType": "store_layout.character_creator_screen",
+                      "navigateInPlace": false,
+                      "screenTitle": {
+                        "value": "Spin-Off Capes",
+                        "replacements": []
+                      }
+                    },
                     "namedLinksToInfoMap": {
                       "dr.persona_creator_page": {
                         "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
@@ -932,6 +1064,16 @@
                       }
                     ],
                     "startDate": "2026-05-01T06:04:35Z",
+                    "linksToInfo": {
+                      "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
+                      "linkType": "external",
+                      "displayType": "store_layout.character_creator_screen",
+                      "navigateInPlace": false,
+                      "screenTitle": {
+                        "value": "Spin-Off Capes",
+                        "replacements": []
+                      }
+                    },
                     "namedLinksToInfoMap": {
                       "dr.persona_creator_page": {
                         "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
@@ -976,6 +1118,16 @@
                       }
                     ],
                     "startDate": "2026-05-01T06:07:21Z",
+                    "linksToInfo": {
+                      "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
+                      "linkType": "external",
+                      "displayType": "store_layout.character_creator_screen",
+                      "navigateInPlace": false,
+                      "screenTitle": {
+                        "value": "Spin-Off Capes",
+                        "replacements": []
+                      }
+                    },
                     "namedLinksToInfoMap": {
                       "dr.persona_creator_page": {
                         "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
@@ -1020,6 +1172,16 @@
                       }
                     ],
                     "startDate": "2026-05-01T06:08:01Z",
+                    "linksToInfo": {
+                      "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
+                      "linkType": "external",
+                      "displayType": "store_layout.character_creator_screen",
+                      "navigateInPlace": false,
+                      "screenTitle": {
+                        "value": "Spin-Off Capes",
+                        "replacements": []
+                      }
+                    },
                     "namedLinksToInfoMap": {
                       "dr.persona_creator_page": {
                         "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
@@ -1064,6 +1226,16 @@
                       }
                     ],
                     "startDate": "2026-05-01T06:08:27Z",
+                    "linksToInfo": {
+                      "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
+                      "linkType": "external",
+                      "displayType": "store_layout.character_creator_screen",
+                      "navigateInPlace": false,
+                      "screenTitle": {
+                        "value": "Spin-Off Capes",
+                        "replacements": []
+                      }
+                    },
                     "namedLinksToInfoMap": {
                       "dr.persona_creator_page": {
                         "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
@@ -1109,7 +1281,12 @@
                     "showOutline": false,
                     "indent": 0.0,
                     "buttonWidth": 0.0,
-                    "color": [0.70196, 0.8392, 0.8588, 0.2],
+                    "color": [
+                      0.70196,
+                      0.8392,
+                      0.8588,
+                      0.2
+                    ],
                     "offerControlIdType": "None"
                   }
                 },
@@ -1127,7 +1304,11 @@
                   "style": {
                     "highlightColor": [],
                     "alignment": "Left",
-                    "textColor": [1.0, 1.0, 1.0],
+                    "textColor": [
+                      1.0,
+                      1.0,
+                      1.0
+                    ],
                     "font": "MinecraftTen",
                     "showBackground": false,
                     "showOutline": false,
@@ -1136,7 +1317,9 @@
                     "color": [],
                     "offerControlIdType": "None"
                   },
-                  "replacements": ["dr.categories.capes"]
+                  "replacements": [
+                    "dr.categories.capes"
+                  ]
                 },
                 "type": "headerComp",
                 "$type": "HeaderComponent"
@@ -1170,10 +1353,128 @@
                       {
                         "type": "persona_piece",
                         "uuid": "977936d8-5377-4e58-ac61-1f959f4d1c8a",
-                        "version": "1.0.0"
+                        "version": "1.0.1"
                       }
                     ],
                     "startDate": "2026-08-26T21:54:15Z",
+                    "linksToInfo": {
+                      "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
+                      "linkType": "external",
+                      "displayType": "store_layout.character_creator_screen",
+                      "navigateInPlace": false,
+                      "screenTitle": {
+                        "value": "Spin-Off Capes",
+                        "replacements": []
+                      }
+                    },
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "navigateInPlace": false,
+                        "screenTitle": {
+                          "value": "Spin-Off Capes",
+                          "replacements": []
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "d7d25b6c-2d13-4c21-b90d-461fd3f6677b",
+                    "contentType": "PersonaDurable",
+                    "title": "Nacreous Cape",
+                    "creatorName": "Minecraft Dungeons II",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeonsII/NacreousCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeonsII/NacreousCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "rare",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "e7f3a2f8-8b6a-42b5-b947-bbd67e07123b",
+                        "version": "1.0.1"
+                      }
+                    ],
+                    "startDate": "2026-11-16T01:05:42Z",
+                    "linksToInfo": {
+                      "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
+                      "linkType": "external",
+                      "displayType": "store_layout.character_creator_screen",
+                      "navigateInPlace": false,
+                      "screenTitle": {
+                        "value": "Spin-Off Capes",
+                        "replacements": []
+                      }
+                    },
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "navigateInPlace": false,
+                        "screenTitle": {
+                          "value": "Spin-Off Capes",
+                          "replacements": []
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "7573cbfd-e733-4f31-92db-788d8b9449d7",
+                    "contentType": "PersonaDurable",
+                    "title": "Slice Slayer Cape",
+                    "creatorName": "Minecraft Dungeons II",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeonsII/SliceSlayerCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeonsII/SliceSlayerCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "legendary",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "4c2240ad-da4d-4b26-8f2e-28bc7b0f296a",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-09-30T03:34:38Z",
+                    "linksToInfo": {
+                      "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
+                      "linkType": "external",
+                      "displayType": "store_layout.character_creator_screen",
+                      "navigateInPlace": false,
+                      "screenTitle": {
+                        "value": "Spin-Off Capes",
+                        "replacements": []
+                      }
+                    },
                     "namedLinksToInfoMap": {
                       "dr.persona_creator_page": {
                         "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
@@ -1214,10 +1515,20 @@
                       {
                         "type": "persona_piece",
                         "uuid": "15324383-6ccb-4fcd-a2f2-ba3bbfdd18b3",
-                        "version": "1.0.0"
+                        "version": "1.0.2"
                       }
                     ],
                     "startDate": "2026-06-09T03:23:21Z",
+                    "linksToInfo": {
+                      "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
+                      "linkType": "external",
+                      "displayType": "store_layout.character_creator_screen",
+                      "navigateInPlace": false,
+                      "screenTitle": {
+                        "value": "Spin-Off Capes",
+                        "replacements": []
+                      }
+                    },
                     "namedLinksToInfoMap": {
                       "dr.persona_creator_page": {
                         "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
@@ -1232,15 +1543,15 @@
                     }
                   },
                   {
-                    "id": "435b2432-cea9-40cc-a488-995d78cded05",
+                    "id": "6e51860c-f70c-4c87-b7e5-1cd1ac2143df",
                     "contentType": "PersonaDurable",
-                    "title": "Twisted Cape",
+                    "title": "Special Cape",
                     "creatorName": "Minecraft Dungeons II",
                     "thumbnail": {
                       "tag": "Thumbnail",
                       "type": "Thumbnail",
-                      "url": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeonsII/TwistedCape.png",
-                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeonsII/TwistedCape.png"
+                      "url": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeonsII/SpecialCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeonsII/SpecialCape.png"
                     },
                     "price": {
                       "listPrice": 0,
@@ -1251,17 +1562,27 @@
                       "virtualCurrencyType": "Minecoin"
                     },
                     "pieceType": "persona_capes",
-                    "rarity": "uncommon",
+                    "rarity": "legendary",
                     "ownership": "Purchased",
                     "packType": "Persona",
                     "packIdentity": [
                       {
                         "type": "persona_piece",
-                        "uuid": "ed8b1cca-94b8-4019-9225-33de7f3d2b5a",
-                        "version": "1.0.0"
+                        "uuid": "d2e3c979-5c52-46ac-82cf-6590e9e20ee5",
+                        "version": "1.0.1"
                       }
                     ],
-                    "startDate": "2026-06-09T03:23:51Z",
+                    "startDate": "2026-09-02T20:03:39Z",
+                    "linksToInfo": {
+                      "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
+                      "linkType": "external",
+                      "displayType": "store_layout.character_creator_screen",
+                      "navigateInPlace": false,
+                      "screenTitle": {
+                        "value": "Spin-Off Capes",
+                        "replacements": []
+                      }
+                    },
                     "namedLinksToInfoMap": {
                       "dr.persona_creator_page": {
                         "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
@@ -1291,10 +1612,42 @@
                 "$type": "DisplayPreviewedPieceOfferComponent"
               }
             ]
+          },
+          {
+            "controlId": "VerticalLineDivider",
+            "components": [
+              {
+                "textureImage": {
+                  "type": "Unknown",
+                  "style": {
+                    "highlightColor": [],
+                    "alignment": "Left",
+                    "textColor": [],
+                    "font": "default",
+                    "showBackground": false,
+                    "showOutline": false,
+                    "indent": 0.0,
+                    "buttonWidth": 0.0,
+                    "color": [
+                      0.70196,
+                      0.8392,
+                      0.8588,
+                      0.2
+                    ],
+                    "offerControlIdType": "None"
+                  }
+                },
+                "type": "textureComp",
+                "$type": "TextureComponent"
+              }
+            ]
           }
         ]
       },
-      { "sectionName": "navigation", "rows": [] }
+      {
+        "sectionName": "navigation",
+        "rows": []
+      }
     ]
   }
 }

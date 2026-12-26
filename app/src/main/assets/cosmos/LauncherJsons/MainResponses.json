@@ -24,6 +24,10 @@
     "response": "ProcessedInApp"
   },
   {
+    "url": "https://store.mktpl.minecraft-services.net/api/v2.0/layout/pages/DressingRoom_Emotes",
+    "response": "MainPages\\Emotes_append.json"
+  },
+  {
     "url": "https://store.mktpl.minecraft-services.net/api/v2.0/layout/pages/DressingRoom_Capes",
     "response": "MainPages\\Capes.json"
   },
@@ -54,10 +58,6 @@
   {
     "url": "https://store.mktpl.minecraft-services.net/api/v2.0/layout/pages/MultiItemPage_CreatorHub",
     "response": "MainPages\\Cosmos_Creator_Hub.json"
-  },
-  {
-    "url": "https://store.mktpl.minecraft-services.net/api/v2.0/layout/pages/MultiItemPage_PauseMenu",
-    "response": "MainPages\\MainMarketplaceButton_append.json"
   },
   {
     "url": "https://store.mktpl.minecraft-services.net/api/v2.0/layout/pages/MultiItemPage_PauseMenu",
@@ -110,6 +110,10 @@
   {
     "url": "https://store.mktpl.minecraft-services.net/api/v2.0/layout/pages/PersonaCreatorPage_master_player_account!BedrockCosmos",
     "response": "MainPages\\BedrockCosmos_PersonaCreatorPage.json"
+  },
+  {
+    "url": "https://store.mktpl.minecraft-services.net/api/v2.0/layout/pages/PersonaCreatorPage_master_player_account!CustomCapes",
+    "response": "MainPages\\CustomCapes_PersonaCreatorPage.json"
   },
   {
     "url": "https://store.mktpl.minecraft-services.net/api/v2.0/layout/pages/CreatorPage_master_player_account!MinecraftHidden",
@@ -394,6 +398,10 @@
     "response": "MainPages\\Creators\\Persona\\NAC_Persona.json"
   },
   {
+    "url": "https://store.mktpl.minecraft-services.net/api/v2.0/layout/pages/PersonaCreatorPage_master_player_account!Oxynix",
+    "response": "MainPages\\Creators\\Persona\\Oxynix_Persona.json"
+  },
+  {
     "url": "https://store.mktpl.minecraft-services.net/api/v2.0/layout/pages/PersonaCreatorPage_master_player_account!Sability",
     "response": "MainPages\\Creators\\Persona\\Sability_Persona.json"
   },
@@ -404,6 +412,10 @@
   {
     "url": "https://store.mktpl.minecraft-services.net/api/v2.0/layout/pages/PersonaCreatorPage_master_player_account!Wizardry",
     "response": "MainPages\\Creators\\Persona\\Wizardry_Persona.json"
+  },
+  {
+    "url": "https://store.mktpl.minecraft-services.net/api/v2.0/layout/pages/MultiItemPage_Bedrock_Cosmos_Extras_Marketplace",
+    "response": "MainPages\\Creators\\Marketplace\\Bedrock_Cosmos_Extras_Marketplace.json"
   },
   {
     "url": "https://store.mktpl.minecraft-services.net/api/v2.0/layout/pages/MultiItemPage_Alleis_Elis_Marketplace",
@@ -475,14 +487,6 @@
     "response": "SkinPacks\\Creators\\BionicBen\\ItemDetail_6thBirthdaySkinPack.json"
   },
   {
-    "url": "https://store.mktpl.minecraft-services.net/api/v2.0/layout/pages/productId/aa0b65fd-8cfe-43dc-a7c0-c306757fe1a3",
-    "response": "SkinPacks\\Creators\\BionicBen\\ItemDetail_Deadmau5SkinPack.json"
-  },
-  {
-    "url": "https://store.mktpl.minecraft-services.net/api/v2.0/layout/pages/ItemDetail_aa0b65fd-8cfe-43dc-a7c0-c306757fe1a3",
-    "response": "SkinPacks\\Creators\\BionicBen\\ItemDetail_Deadmau5SkinPack.json"
-  },
-  {
     "url": "https://store.mktpl.minecraft-services.net/api/v2.0/layout/pages/productId/aa8a18de-f2b0-40be-bc70-c4cd9dd6ae62",
     "response": "SkinPacks\\Creators\\BionicBen\\ItemDetail_BionicBenSkinPack.json"
   },
@@ -491,12 +495,44 @@
     "response": "SkinPacks\\Creators\\BionicBen\\ItemDetail_BionicBenSkinPack.json"
   },
   {
+    "url": "https://store.mktpl.minecraft-services.net/api/v2.0/layout/pages/productId/aa0b65fd-8cfe-43dc-a7c0-c306757fe1a3",
+    "response": "SkinPacks\\Creators\\BionicBen\\ItemDetail_Deadmau5SkinPack.json"
+  },
+  {
+    "url": "https://store.mktpl.minecraft-services.net/api/v2.0/layout/pages/ItemDetail_aa0b65fd-8cfe-43dc-a7c0-c306757fe1a3",
+    "response": "SkinPacks\\Creators\\BionicBen\\ItemDetail_Deadmau5SkinPack.json"
+  },
+  {
+    "url": "https://store.mktpl.minecraft-services.net/api/v2.0/layout/pages/productId/57f456c7-5ffc-481f-909e-abb3562906c8",
+    "response": "SkinPacks\\Creators\\BionicBen\\ItemDetail_HalloRemixSkinPack.json"
+  },
+  {
+    "url": "https://store.mktpl.minecraft-services.net/api/v2.0/layout/pages/ItemDetail_57f456c7-5ffc-481f-909e-abb3562906c8",
+    "response": "SkinPacks\\Creators\\BionicBen\\ItemDetail_HalloRemixSkinPack.json"
+  },
+  {
     "url": "https://store.mktpl.minecraft-services.net/api/v2.0/layout/pages/productId/0ce8d2eb-d178-4ae9-8060-00fd9714c93b",
     "response": "SkinPacks\\Creators\\BionicBen\\ItemDetail_ProjectStarSkinPack.json"
   },
   {
     "url": "https://store.mktpl.minecraft-services.net/api/v2.0/layout/pages/ItemDetail_0ce8d2eb-d178-4ae9-8060-00fd9714c93b",
     "response": "SkinPacks\\Creators\\BionicBen\\ItemDetail_ProjectStarSkinPack.json"
+  },
+  {
+    "url": "https://store.mktpl.minecraft-services.net/api/v2.0/layout/pages/productId/f708ffdc-8551-4c19-a8d9-53dba4a9edab",
+    "response": "SkinPacks\\Creators\\Exports\\ItemDetail_EHC1.json"
+  },
+  {
+    "url": "https://store.mktpl.minecraft-services.net/api/v2.0/layout/pages/ItemDetail_f708ffdc-8551-4c19-a8d9-53dba4a9edab",
+    "response": "SkinPacks\\Creators\\Exports\\ItemDetail_EHC1.json"
+  },
+  {
+    "url": "https://store.mktpl.minecraft-services.net/api/v2.0/layout/pages/productId/69a4db1a-473e-4f26-8b18-1ec8354b78cc",
+    "response": "SkinPacks\\Creators\\Exports\\ItemDetail_EHC2.json"
+  },
+  {
+    "url": "https://store.mktpl.minecraft-services.net/api/v2.0/layout/pages/ItemDetail_69a4db1a-473e-4f26-8b18-1ec8354b78cc",
+    "response": "SkinPacks\\Creators\\Exports\\ItemDetail_EHC2.json"
   },
   {
     "url": "https://store.mktpl.minecraft-services.net/api/v2.0/layout/pages/productId/22688cde-3822-4bd8-9638-625713ba4dfd",
@@ -798,6 +834,10 @@
     "response": "MainPages\\PersonaCategories\\CreeperCrunchCereal.json"
   },
   {
+    "url": "https://store.mktpl.minecraft-services.net/api/v2.0/layout/pages/DressingRoom_CustomEmotes",
+    "response": "MainPages\\PersonaCategories\\CustomEmotes.json"
+  },
+  {
     "url": "https://store.mktpl.minecraft-services.net/api/v2.0/layout/pages/DressingRoom_MinecraftDungeons",
     "response": "MainPages\\PersonaCategories\\MinecraftDungeons.json"
   },
@@ -834,6 +874,19 @@
   {
     "url": "https://store.mktpl.minecraft-services.net/api/v2.0/layout/pages/ItemDetail_be094038-1e9b-42ca-b849-7c6345f2be50",
     "response": "Other\\CapePhysics\\ItemDetail_CapePhysics.json"
+  },
+  // Enchanted Capes
+  {
+    "url": "https://store.mktpl.minecraft-services.net/api/v2.0/layout/pages/packId/fb99a701-b723-495a-853d-dd0cf859add6",
+    "response": "Other\\EnchantedCapes\\ItemDetail_EnchantedCapes.json"
+  },
+  {
+    "url": "https://store.mktpl.minecraft-services.net/api/v2.0/layout/pages/productId/9b664e31-abc5-4d65-b99a-2515e87df717",
+    "response": "Other\\EnchantedCapes\\ItemDetail_EnchantedCapes.json"
+  },
+  {
+    "url": "https://store.mktpl.minecraft-services.net/api/v2.0/layout/pages/ItemDetail_9b664e31-abc5-4d65-b99a-2515e87df717",
+    "response": "Other\\EnchantedCapes\\ItemDetail_EnchantedCapes.json"
   },
   // Hidden DLC (Replace later with API instead)
   {

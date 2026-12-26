@@ -38,6 +38,83 @@
                 "isVisible": true,
                 "type": "topBarMinecoinComp",
                 "$type": "TopBarMinecoinComponent"
+              },
+              {
+                "linksToInfo": {
+                  "linksTo": "Search_SearchHome",
+                  "linkType": "pageId",
+                  "displayType": "store_layout.store_data_driven_screen",
+                  "screenTitle": {
+                    "value": "store.search.title",
+                    "style": {
+                      "highlightColor": [],
+                      "alignment": "Left",
+                      "textColor": [],
+                      "font": "MinecraftTen",
+                      "showBackground": false,
+                      "showOutline": false,
+                      "indent": 0,
+                      "buttonWidth": 0,
+                      "color": [],
+                      "offerControlIdType": "None",
+                      "outlineColor": []
+                    },
+                    "replacements": []
+                  },
+                  "navigateInPlace": false
+                },
+                "isVisible": true,
+                "type": "topBarSearchComp",
+                "$type": "TopBarSearchComponent"
+              },
+              {
+                "linksToInfo": {
+                  "linksTo": "MultiItemPage_Inventory",
+                  "linkType": "pageId",
+                  "displayType": "store_layout.store_data_driven_screen",
+                  "screenTitle": {
+                    "value": "store.myLibrary",
+                    "style": {
+                      "highlightColor": [],
+                      "alignment": "Left",
+                      "textColor": [],
+                      "font": "MinecraftTen",
+                      "showBackground": false,
+                      "showOutline": false,
+                      "indent": 0,
+                      "buttonWidth": 0,
+                      "color": [],
+                      "offerControlIdType": "None",
+                      "outlineColor": []
+                    },
+                    "replacements": []
+                  },
+                  "navigateInPlace": false
+                },
+                "isVisible": true,
+                "topBarIcon": {
+                  "type": "SidebarNavIcon",
+                  "localPath": "textures/ui/sidebar_icons/my_content_large"
+                },
+                "inventoryTitle": {
+                  "value": "store.myLibrary",
+                  "style": {
+                    "highlightColor": [],
+                    "alignment": "Left",
+                    "textColor": [],
+                    "font": "SmoothWithEmoticons",
+                    "showBackground": false,
+                    "showOutline": false,
+                    "indent": 0,
+                    "buttonWidth": 0,
+                    "color": [],
+                    "offerControlIdType": "None",
+                    "outlineColor": []
+                  },
+                  "replacements": []
+                },
+                "type": "topBarInventoryComp",
+                "$type": "TopBarInventoryComponent"
               }
             ]
           },
@@ -103,8 +180,8 @@
                     "thumbnail": {
                       "tag": "Thumbnail",
                       "type": "Thumbnail",
-                      "url": "https://bedrock-cosmos.app/thumbnails/AlleisSkinPack_Update1_thumbnail.jpg",
-                      "urlWithResolution": "https://bedrock-cosmos.app/thumbnails/AlleisSkinPack_Update1_thumbnail.jpg?width=800&height=450"
+                      "url": "https://bedrock-cosmos.app/thumbnails/AlleisSkinPack_Update2_thumbnail.jpg",
+                      "urlWithResolution": "https://bedrock-cosmos.app/thumbnails/AlleisSkinPack_Update2_thumbnail.jpg?width=800&height=450"
                     },
                     "price": {
                       "listPrice": 0,
@@ -126,7 +203,7 @@
                       "navigateInPlace": false
                     },
                     "statistics": {
-                      "skins": 184,
+                      "skins": 190,
                       "worlds": 0,
                       "textures": 0,
                       "behaviors": 0,
@@ -139,7 +216,7 @@
                       {
                         "type": "skinpack",
                         "uuid": "4c7836bf-ea15-46ec-9868-33fe9b455631",
-                        "version": "1.3.8"
+                        "version": "1.3.9"
                       }
                     ],
                     "contents": [],
@@ -188,7 +265,7 @@
                       "behaviors": 0,
                       "addOns": 0
                     },
-                    "flags": ["New"],
+                    "flags": [],
                     "ownership": "NotOwned",
                     "packType": "SkinPack",
                     "packIdentity": [
