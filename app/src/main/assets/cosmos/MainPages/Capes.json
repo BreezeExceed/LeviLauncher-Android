@@ -43,8 +43,8 @@
                       "font": "MinecraftTen",
                       "showBackground": false,
                       "showOutline": false,
-                      "indent": 0,
-                      "buttonWidth": 0,
+                      "indent": 0.0,
+                      "buttonWidth": 0.0,
                       "color": [],
                       "offerControlIdType": "None"
                     },
@@ -70,8 +70,8 @@
                       "font": "MinecraftTen",
                       "showBackground": false,
                       "showOutline": false,
-                      "indent": 0,
-                      "buttonWidth": 0,
+                      "indent": 0.0,
+                      "buttonWidth": 0.0,
                       "color": [],
                       "offerControlIdType": "None"
                     },
@@ -94,12 +94,12 @@
                   "style": {
                     "highlightColor": [],
                     "alignment": "Left",
-                    "textColor": [1, 1, 1],
+                    "textColor": [1.0, 1.0, 1.0],
                     "font": "MinecraftTen",
                     "showBackground": false,
                     "showOutline": false,
-                    "indent": 0,
-                    "buttonWidth": 0,
+                    "indent": 0.0,
+                    "buttonWidth": 0.0,
                     "color": [],
                     "offerControlIdType": "None"
                   },
@@ -149,6 +149,46 @@
                       }
                     ],
                     "startDate": "2024-05-17T15:00:00Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!301F442C3B63DC20",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
+                    "id": "f3e77de1-3ab8-4a79-acce-b1bbf5c297a4",
+                    "contentType": "PersonaDurable",
+                    "title": "Builder Cape",
+                    "creatorName": "Minecraft",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/98a34e08-7be0-461c-bf06-f82c83871205/builder_cape_Thumbnail_0.png",
+                      "urlWithResolution": "https://xforgeassets002.xboxlive.com/pf-namespace-b63a0803d3653643/98a34e08-7be0-461c-bf06-f82c83871205/builder_cape_Thumbnail_0.png?width=800&height=450"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "legendary",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "bc3c0aa3-c170-b219-250b-3e4e8cc8a031",
+                        "version": "1.1.0"
+                      }
+                    ],
+                    "startDate": "2025-10-25T12:00:00Z",
                     "namedLinksToInfoMap": {
                       "dr.persona_creator_page": {
                         "linksTo": "PersonaCreatorPage_master_player_account!301F442C3B63DC20",
@@ -309,15 +349,15 @@
                     }
                   },
                   {
-                    "id": "5ebb1117-0c01-4b0d-b7b0-7c312e11b952",
+                    "id": "eb67460a-a95d-4874-8cf0-5eea31642c7a",
                     "contentType": "PersonaDurable",
                     "title": "Crafter Cape",
                     "creatorName": "Minecraft",
                     "thumbnail": {
                       "tag": "Thumbnail",
                       "type": "Thumbnail",
-                      "url": "https://capes.bedrock-cosmos.app/icons/Crafter_cape.png",
-                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/Crafter_cape.png"
+                      "url": "https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/c2ebca1e-4951-4957-8b78-d64073838a98/crafter_cape_Thumbnail_0.png",
+                      "urlWithResolution": "https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/c2ebca1e-4951-4957-8b78-d64073838a98/crafter_cape_Thumbnail_0.png?width=800&height=450"
                     },
                     "price": {
                       "listPrice": 0,
@@ -334,48 +374,8 @@
                     "packIdentity": [
                       {
                         "type": "persona_piece",
-                        "uuid": "2e155d8d-d3af-4a45-9fb2-1429cdac1275",
-                        "version": "1.0.0"
-                      }
-                    ],
-                    "startDate": "2025-10-25T12:00:00Z",
-                    "namedLinksToInfoMap": {
-                      "dr.persona_creator_page": {
-                        "linksTo": "PersonaCreatorPage_master_player_account!301F442C3B63DC20",
-                        "linkType": "external",
-                        "displayType": "store_layout.character_creator_screen",
-                        "navigateInPlace": false
-                      }
-                    }
-                  },
-                  {
-                    "id": "fadaddbd-da2a-4d90-b81a-ba1484c1b872",
-                    "contentType": "PersonaDurable",
-                    "title": "Crafter (Upside Down) Cape",
-                    "creatorName": "Minecraft",
-                    "thumbnail": {
-                      "tag": "Thumbnail",
-                      "type": "Thumbnail",
-                      "url": "https://capes.bedrock-cosmos.app/icons/CrafterUpsideDown_cape.png",
-                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/CrafterUpsideDown_cape.png"
-                    },
-                    "price": {
-                      "listPrice": 0,
-                      "realmsInfo": {
-                        "inRealmsPlus": false
-                      },
-                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
-                      "virtualCurrencyType": "Minecoin"
-                    },
-                    "pieceType": "persona_capes",
-                    "rarity": "legendary",
-                    "ownership": "Purchased",
-                    "packType": "Persona",
-                    "packIdentity": [
-                      {
-                        "type": "persona_piece",
-                        "uuid": "8af1df2a-87e0-4379-8516-a2cb73dd5277",
-                        "version": "1.0.0"
+                        "uuid": "6f9ff976-a1a3-0b9a-118c-7604320381ef",
+                        "version": "1.1.0"
                       }
                     ],
                     "startDate": "2025-10-25T12:00:00Z",
@@ -529,56 +529,6 @@
                       }
                     ],
                     "startDate": "2025-02-11T01:00:00Z",
-                    "namedLinksToInfoMap": {
-                      "dr.persona_creator_page": {
-                        "linksTo": "PersonaCreatorPage_master_player_account!301F442C3B63DC20",
-                        "linkType": "external",
-                        "displayType": "store_layout.character_creator_screen",
-                        "navigateInPlace": false
-                      }
-                    }
-                  },
-                  {
-                    "id": "7b59f6ad-d9aa-4b12-baf3-bd61ada29970",
-                    "contentType": "PersonaDurable",
-                    "title": "MC Experience Cape",
-                    "creatorName": "Minecraft",
-                    "thumbnail": {
-                      "tag": "Thumbnail",
-                      "type": "Thumbnail",
-                      "url": "https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/5528da8b-8328-40fd-b666-40f5a64d5c4c/cape_lbe_Thumbnail_0.png",
-                      "urlWithResolution": "https://xforgeassets001.xboxlive.com:443/pf-namespace-b63a0803d3653643/5528da8b-8328-40fd-b666-40f5a64d5c4c/cape_lbe_Thumbnail_0.png?width=800&height=450"
-                    },
-                    "price": {
-                      "listPrice": 0,
-                      "realmsInfo": {
-                        "inRealmsPlus": false
-                      },
-                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
-                      "virtualCurrencyType": "Minecoin"
-                    },
-                    "creatorPage": "CreatorPage_master_player_account!301F442C3B63DC20",
-                    "flags": [],
-                    "pieceType": "persona_capes",
-                    "rarity": "legendary",
-                    "ownership": "Purchased",
-                    "packType": "Persona",
-                    "packIdentity": [
-                      {
-                        "type": "persona_piece",
-                        "uuid": "efd2b594-49bb-48b9-b9f2-9b0ac2ef3af4",
-                        "version": "1.1.0"
-                      }
-                    ],
-                    "images": [
-                      {
-                        "tag": "Thumbnail",
-                        "type": "Thumbnail",
-                        "url": "https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/5528da8b-8328-40fd-b666-40f5a64d5c4c/cape_lbe_Thumbnail_0.png",
-                        "urlWithResolution": "https://xforgeassets001.xboxlive.com:443/pf-namespace-b63a0803d3653643/5528da8b-8328-40fd-b666-40f5a64d5c4c/cape_lbe_Thumbnail_0.png?width=800&height=450"
-                      }
-                    ],
-                    "startDate": "2024-10-18T15:00:00Z",
                     "namedLinksToInfoMap": {
                       "dr.persona_creator_page": {
                         "linksTo": "PersonaCreatorPage_master_player_account!301F442C3B63DC20",
@@ -779,6 +729,46 @@
                       }
                     ],
                     "startDate": "2022-01-18T18:00:00Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!301F442C3B63DC20",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
+                    "id": "3185d1ea-d304-46dc-addf-bd6c6498ec71",
+                    "contentType": "PersonaDurable",
+                    "title": "Moonlight Trail Cape",
+                    "creatorName": "Minecraft",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/b0762502-9ad6-47cf-91bb-dc1203f5ac2a/moonlight_trail_cape_Thumbnail_0.png",
+                      "urlWithResolution": "https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/b0762502-9ad6-47cf-91bb-dc1203f5ac2a/moonlight_trail_cape_Thumbnail_0.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "legendary",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "fb61d2ba-2125-aca5-eda9-f3d9c7638205",
+                        "version": "1.1.0"
+                      }
+                    ],
+                    "startDate": "2026-02-26T18:01:34Z",
                     "namedLinksToInfoMap": {
                       "dr.persona_creator_page": {
                         "linksTo": "PersonaCreatorPage_master_player_account!301F442C3B63DC20",
@@ -1043,6 +1033,56 @@
                     }
                   },
                   {
+                    "id": "7b59f6ad-d9aa-4b12-baf3-bd61ada29970",
+                    "contentType": "PersonaDurable",
+                    "title": "Villager Rescue Cape",
+                    "creatorName": "Minecraft",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/5528da8b-8328-40fd-b666-40f5a64d5c4c/cape_lbe_Thumbnail_0.png",
+                      "urlWithResolution": "https://xforgeassets001.xboxlive.com:443/pf-namespace-b63a0803d3653643/5528da8b-8328-40fd-b666-40f5a64d5c4c/cape_lbe_Thumbnail_0.png?width=800&height=450"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "creatorPage": "CreatorPage_master_player_account!301F442C3B63DC20",
+                    "flags": [],
+                    "pieceType": "persona_capes",
+                    "rarity": "legendary",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "efd2b594-49bb-48b9-b9f2-9b0ac2ef3af4",
+                        "version": "1.1.0"
+                      }
+                    ],
+                    "images": [
+                      {
+                        "tag": "Thumbnail",
+                        "type": "Thumbnail",
+                        "url": "https://xforgeassets001.xboxlive.com/pf-namespace-b63a0803d3653643/5528da8b-8328-40fd-b666-40f5a64d5c4c/cape_lbe_Thumbnail_0.png",
+                        "urlWithResolution": "https://xforgeassets001.xboxlive.com:443/pf-namespace-b63a0803d3653643/5528da8b-8328-40fd-b666-40f5a64d5c4c/cape_lbe_Thumbnail_0.png?width=800&height=450"
+                      }
+                    ],
+                    "startDate": "2024-10-18T15:00:00Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!301F442C3B63DC20",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
                     "id": "d323193d-0897-4b95-9bf4-4fdb7905fffb",
                     "contentType": "PersonaDurable",
                     "title": "Yearn Cape",
@@ -1183,8 +1223,8 @@
                     "font": "default",
                     "showBackground": false,
                     "showOutline": false,
-                    "indent": 0,
-                    "buttonWidth": 0,
+                    "indent": 0.0,
+                    "buttonWidth": 0.0,
                     "color": [0.70196, 0.8392, 0.8588, 0.2],
                     "offerControlIdType": "None"
                   }
@@ -1203,12 +1243,12 @@
                   "style": {
                     "highlightColor": [],
                     "alignment": "Left",
-                    "textColor": [1, 1, 1],
+                    "textColor": [1.0, 1.0, 1.0],
                     "font": "MinecraftTen",
                     "showBackground": false,
                     "showOutline": false,
-                    "indent": 0,
-                    "buttonWidth": 0,
+                    "indent": 0.0,
+                    "buttonWidth": 0.0,
                     "color": [],
                     "offerControlIdType": "None"
                   },
@@ -3565,8 +3605,8 @@
                     "font": "default",
                     "showBackground": false,
                     "showOutline": false,
-                    "indent": 0,
-                    "buttonWidth": 0,
+                    "indent": 0.0,
+                    "buttonWidth": 0.0,
                     "color": [0.70196, 0.8392, 0.8588, 0.2],
                     "offerControlIdType": "None"
                   }
@@ -3581,16 +3621,16 @@
             "components": [
               {
                 "text": {
-                  "value": "Custom Capes (32)",
+                  "value": "Spin-Off Capes (25)",
                   "style": {
                     "highlightColor": [],
                     "alignment": "Left",
-                    "textColor": [1, 1, 1],
+                    "textColor": [1.0, 1.0, 1.0],
                     "font": "MinecraftTen",
                     "showBackground": false,
                     "showOutline": false,
-                    "indent": 0,
-                    "buttonWidth": 0,
+                    "indent": 0.0,
+                    "buttonWidth": 0.0,
                     "color": [],
                     "offerControlIdType": "None"
                   },
@@ -3601,6 +3641,1260 @@
               },
               {
                 "items": [
+                  {
+                    "id": "e6ac6826-b590-4aaf-b87a-c4499d4283a1",
+                    "contentType": "PersonaDurable",
+                    "title": "Amethyst Cape",
+                    "creatorName": "Minecraft Dungeons",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeons/AmethystCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeons/AmethystCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "epic",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "14b678be-c843-40e8-b748-accfce84c2f4",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-05-01T05:13:54Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "navigateInPlace": false,
+                        "screenTitle": {
+                          "value": "Spin-Off Capes",
+                          "replacements": []
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "a115555a-315d-4a0f-8437-78df54a3f653",
+                    "contentType": "PersonaDurable",
+                    "title": "Birthday (Dungeons) Cape",
+                    "creatorName": "Minecraft Dungeons",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeons/BirthdayDungeonsCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeons/BirthdayDungeonsCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "legendary",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "f7966e59-9cd9-4ca8-8dae-13766c9611c7",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-05-01T05:14:45Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "navigateInPlace": false,
+                        "screenTitle": {
+                          "value": "Spin-Off Capes",
+                          "replacements": []
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "cac8a80c-dfd5-4056-9af0-3bb549a9e8d3",
+                    "contentType": "PersonaDurable",
+                    "title": "Cloudy Climb Cape",
+                    "creatorName": "Minecraft Dungeons",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeons/CloudyClimbCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeons/CloudyClimbCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "epic",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "371b2b70-b2f9-4b2b-b4f6-7dfda684df4f",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-05-01T05:15:32Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "navigateInPlace": false,
+                        "screenTitle": {
+                          "value": "Spin-Off Capes",
+                          "replacements": []
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "d4e66f66-c47e-4020-8fdf-897432617d02",
+                    "contentType": "PersonaDurable",
+                    "title": "Cloudy Climb (Trailer) Cape",
+                    "creatorName": "Minecraft Dungeons",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeons/CloudyClimbTrailerCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeons/CloudyClimbTrailerCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "common",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "27f0c858-e165-4bc9-8598-142b26fe2010",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-05-01T05:17:31Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "navigateInPlace": false,
+                        "screenTitle": {
+                          "value": "Spin-Off Capes",
+                          "replacements": []
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "703106e8-a075-4b96-9ab6-f93a42c5b54c",
+                    "contentType": "PersonaDurable",
+                    "title": "Corrupted Creeper Cape",
+                    "creatorName": "Minecraft Dungeons II",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeonsII/CorruptedCreeperCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeonsII/CorruptedCreeperCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "legendary",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "977936d8-5377-4e58-ac61-1f959f4d1c8a",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-08-26T21:54:15Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "navigateInPlace": false,
+                        "screenTitle": {
+                          "value": "Spin-Off Capes",
+                          "replacements": []
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "cae14f00-efc1-4be9-afcf-513a125a8e91",
+                    "contentType": "PersonaDurable",
+                    "title": "Cow Crusader Cape",
+                    "creatorName": "Minecraft Dungeons",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeons/CowCrusaderCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeons/CowCrusaderCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "epic",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "58dcdf0f-0699-4c49-a012-61291da0756a",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-05-01T05:18:15Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "navigateInPlace": false,
+                        "screenTitle": {
+                          "value": "Spin-Off Capes",
+                          "replacements": []
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "1f0b25db-b7bc-4080-b345-394a3f18c977",
+                    "contentType": "PersonaDurable",
+                    "title": "Downpour Cape",
+                    "creatorName": "Minecraft Dungeons",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeons/DownpourCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeons/DownpourCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "rare",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "d6e8ac80-5610-4886-86c7-8fec3e3619f4",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-05-01T05:19:24Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "navigateInPlace": false,
+                        "screenTitle": {
+                          "value": "Spin-Off Capes",
+                          "replacements": []
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "615a566e-d44b-4de4-9d91-46fc20072141",
+                    "contentType": "PersonaDurable",
+                    "title": "Fauna Faire Cape",
+                    "creatorName": "Minecraft Dungeons",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeons/FaunaFaireCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeons/FaunaFaireCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "epic",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "636f57e0-9894-4fde-a52a-720cbfe65b2d",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-05-01T05:19:58Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "navigateInPlace": false,
+                        "screenTitle": {
+                          "value": "Spin-Off Capes",
+                          "replacements": []
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "a82f16ff-2520-4024-b318-13aca62e6710",
+                    "contentType": "PersonaDurable",
+                    "title": "Gift Wrap Cape",
+                    "creatorName": "Minecraft Dungeons",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeons/GiftWrapCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeons/GiftWrapCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "legendary",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "39aabd06-c2e5-4c0f-8a4b-465f7f552df7",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-05-01T05:21:36Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "navigateInPlace": false,
+                        "screenTitle": {
+                          "value": "Spin-Off Capes",
+                          "replacements": []
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "6335945a-ce24-41e1-9401-66c2e4d25557",
+                    "contentType": "PersonaDurable",
+                    "title": "Glow Cape",
+                    "creatorName": "Minecraft Dungeons",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeons/GlowCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeons/GlowCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "rare",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "f7fc26e4-6b41-4f37-abea-d7a1656dc098",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-05-01T05:22:55Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "navigateInPlace": false,
+                        "screenTitle": {
+                          "value": "Spin-Off Capes",
+                          "replacements": []
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "1da006d2-a91d-4677-9492-6ef57c6b7b35",
+                    "contentType": "PersonaDurable",
+                    "title": "Gourdian Cape",
+                    "creatorName": "Minecraft Dungeons",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeons/GourdianCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeons/GourdianCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "common",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "3791acc0-ca2d-4565-b2ec-609844bb5e49",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-05-01T05:36:43Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "navigateInPlace": false,
+                        "screenTitle": {
+                          "value": "Spin-Off Capes",
+                          "replacements": []
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "ee861fd0-95dd-4954-af6e-1962582facfb",
+                    "contentType": "PersonaDurable",
+                    "title": "Hammer Cape",
+                    "creatorName": "Minecraft Dungeons",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeons/HammerCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeons/HammerCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "common",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "7e32bd07-c2a6-4355-a76d-9223e3fbf086",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-05-01T05:56:26Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "navigateInPlace": false,
+                        "screenTitle": {
+                          "value": "Spin-Off Capes",
+                          "replacements": []
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "2de148de-3196-4dac-8e2a-a28e589da380",
+                    "contentType": "PersonaDurable",
+                    "title": "Hero Cape",
+                    "creatorName": "Minecraft Dungeons",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeons/HeroCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeons/HeroCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "uncommon",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "efb8e959-a115-44a4-9cc5-eaa999e10e81",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-05-01T05:57:09Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "navigateInPlace": false,
+                        "screenTitle": {
+                          "value": "Spin-Off Capes",
+                          "replacements": []
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "1a20c9bd-838b-4dad-b1b0-4e93a66b5fad",
+                    "contentType": "PersonaDurable",
+                    "title": "Iceologer Cape",
+                    "creatorName": "Minecraft Dungeons",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeons/IceologerCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeons/IceologerCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "legendary",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "ded51bbe-889a-4d63-9cb6-fe3745d226f0",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-05-01T05:58:44Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "navigateInPlace": false,
+                        "screenTitle": {
+                          "value": "Spin-Off Capes",
+                          "replacements": []
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "372ef312-7f50-4e2b-a985-62cb832e4c55",
+                    "contentType": "PersonaDurable",
+                    "title": "Iron Golem Cape",
+                    "creatorName": "Minecraft Dungeons",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeons/IronGolemCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeons/IronGolemCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "common",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "466837c1-a75b-40ea-97b1-7a9e7da15a9b",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-05-01T05:59:49Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "navigateInPlace": false,
+                        "screenTitle": {
+                          "value": "Spin-Off Capes",
+                          "replacements": []
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "4cd3e857-ccdc-4d38-86cc-a7df3863973a",
+                    "contentType": "PersonaDurable",
+                    "title": "Luminous Night Cape",
+                    "creatorName": "Minecraft Dungeons",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeons/LuminousNightCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeons/LuminousNightCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "epic",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "d498e79e-91d2-4f4f-a51a-9bd8767e0caa",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-05-01T06:02:57Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "navigateInPlace": false,
+                        "screenTitle": {
+                          "value": "Spin-Off Capes",
+                          "replacements": []
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "1bcf2c21-652e-4ae4-9af2-630968571130",
+                    "contentType": "PersonaDurable",
+                    "title": "Mystery Cape",
+                    "creatorName": "Minecraft Dungeons",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeons/MysteryCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeons/MysteryCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "common",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "ba897dba-f47a-4940-9592-09a1414119fa",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-05-01T06:03:35Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "navigateInPlace": false,
+                        "screenTitle": {
+                          "value": "Spin-Off Capes",
+                          "replacements": []
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "a04cbd2c-fc46-452a-ad9a-b6aaa24b6a87",
+                    "contentType": "PersonaDurable",
+                    "title": "Ominous Cape",
+                    "creatorName": "Minecraft Dungeons",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeons/OminousCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeons/OminousCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "legendary",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "5f4cbce0-55c6-42c0-bd05-3c5f7fb1713b",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-05-01T06:04:09Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "navigateInPlace": false,
+                        "screenTitle": {
+                          "value": "Spin-Off Capes",
+                          "replacements": []
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "e0a2af8c-ee2f-4103-90d6-545c23c843eb",
+                    "contentType": "PersonaDurable",
+                    "title": "Phantom Cape",
+                    "creatorName": "Minecraft Dungeons",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeons/PhantomCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeons/PhantomCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "legendary",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "7a37e8ac-0c7f-40b2-86c7-2c2fb3be303a",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-05-01T06:04:35Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "navigateInPlace": false,
+                        "screenTitle": {
+                          "value": "Spin-Off Capes",
+                          "replacements": []
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "a7eda0a7-5896-4e05-a01d-e03449567ecb",
+                    "contentType": "PersonaDurable",
+                    "title": "Prism Cape",
+                    "creatorName": "Minecraft Dungeons",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeons/PrismCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeons/PrismCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "epic",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "a5f4cadf-7fa9-4483-862e-681255749ebe",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-05-01T06:04:35Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "navigateInPlace": false,
+                        "screenTitle": {
+                          "value": "Spin-Off Capes",
+                          "replacements": []
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "6a07d42d-3e17-45b4-b712-0d6165e7c2d5",
+                    "contentType": "PersonaDurable",
+                    "title": "Red Royal Cape",
+                    "creatorName": "Minecraft Dungeons",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeons/RedRoyalCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeons/RedRoyalCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "common",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "64c2843c-8350-4586-b178-309b7f7fe9a1",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-05-01T06:07:21Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "navigateInPlace": false,
+                        "screenTitle": {
+                          "value": "Spin-Off Capes",
+                          "replacements": []
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "47fb8bcd-9db1-4262-b1ad-c1c6bafdeaac",
+                    "contentType": "PersonaDurable",
+                    "title": "Sinister Cape",
+                    "creatorName": "Minecraft Dungeons",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeons/SinisterCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeons/SinisterCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "uncommon",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "6acb12ab-16e7-4133-ac15-ea90b29d1a03",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-05-01T06:08:01Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "navigateInPlace": false,
+                        "screenTitle": {
+                          "value": "Spin-Off Capes",
+                          "replacements": []
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "a22db560-6235-4171-a286-5f86f5077bff",
+                    "contentType": "PersonaDurable",
+                    "title": "Soul Cape",
+                    "creatorName": "Minecraft Dungeons II",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeonsII/SoulCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeonsII/SoulCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "uncommon",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "15324383-6ccb-4fcd-a2f2-ba3bbfdd18b3",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-06-09T03:23:21Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "navigateInPlace": false,
+                        "screenTitle": {
+                          "value": "Spin-Off Capes",
+                          "replacements": []
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "1a3f66b4-a66b-4a44-bb79-d795ca40bbf7",
+                    "contentType": "PersonaDurable",
+                    "title": "Turtle Shell Cape",
+                    "creatorName": "Minecraft Dungeons",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeons/TurtleShellCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeons/TurtleShellCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "rare",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "aa48eb4b-390b-4ebe-8185-8bff1bd89e6a",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-05-01T06:08:27Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "navigateInPlace": false,
+                        "screenTitle": {
+                          "value": "Spin-Off Capes",
+                          "replacements": []
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "435b2432-cea9-40cc-a488-995d78cded05",
+                    "contentType": "PersonaDurable",
+                    "title": "Twisted Cape",
+                    "creatorName": "Minecraft Dungeons II",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeonsII/TwistedCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/MinecraftDungeonsII/TwistedCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "uncommon",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "ed8b1cca-94b8-4019-9225-33de7f3d2b5a",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-06-09T03:23:51Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!SpinOffCapes",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "navigateInPlace": false,
+                        "screenTitle": {
+                          "value": "Spin-Off Capes",
+                          "replacements": []
+                        }
+                      }
+                    }
+                  }
+                ],
+                "totalItems": 400,
+                "customStoreRowConfiguration": {
+                  "seeAllVisible": false,
+                  "maxOffers": 400,
+                  "arrowsVisible": false,
+                  "visibleOffersPerRow": 6
+                },
+                "type": "itemListComp",
+                "$type": "ItemListComponent"
+              },
+              {
+                "type": "dispPreviewPieceComp",
+                "$type": "DisplayPreviewedPieceOfferComponent"
+              }
+            ]
+          },
+          {
+            "controlId": "VerticalLineDivider",
+            "components": [
+              {
+                "textureImage": {
+                  "type": "Unknown",
+                  "style": {
+                    "highlightColor": [],
+                    "alignment": "Left",
+                    "textColor": [],
+                    "font": "default",
+                    "showBackground": false,
+                    "showOutline": false,
+                    "indent": 0.0,
+                    "buttonWidth": 0.0,
+                    "color": [0.70196, 0.8392, 0.8588, 0.2],
+                    "offerControlIdType": "None"
+                  }
+                },
+                "type": "textureComp",
+                "$type": "TextureComponent"
+              }
+            ]
+          },
+          {
+            "controlId": "GridList",
+            "components": [
+              {
+                "text": {
+                  "value": "Custom Capes (64)",
+                  "style": {
+                    "highlightColor": [],
+                    "alignment": "Left",
+                    "textColor": [1.0, 1.0, 1.0],
+                    "font": "MinecraftTen",
+                    "showBackground": false,
+                    "showOutline": false,
+                    "indent": 0.0,
+                    "buttonWidth": 0.0,
+                    "color": [],
+                    "offerControlIdType": "None"
+                  },
+                  "replacements": ["dr.categories.capes"]
+                },
+                "type": "headerComp",
+                "$type": "HeaderComponent"
+              },
+              {
+                "items": [
+                  {
+                    "id": "5bba5540-377b-4ec2-9633-4551c4e82e37",
+                    "contentType": "PersonaDurable",
+                    "title": "Android Cape",
+                    "creatorName": "BionicBen",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/AndroidCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/AndroidCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "common",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "4a48472c-2256-41db-9b96-790276e84fc1",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2025-10-25T12:00:00Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!BedrockCosmos",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "screenTitle": {
+                          "value": "Custom Capes",
+                          "replacements": []
+                        },
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
+                    "id": "9fa8cacf-5aef-4415-b655-ab82df15656d",
+                    "contentType": "PersonaDurable",
+                    "title": "Bed Cape",
+                    "creatorName": "Liefubledo",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/BedNewCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/BedNewCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "common",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "1d61e212-7588-4f81-aaf6-b06c0a3ece05",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2025-10-25T12:00:00Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!BedrockCosmos",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "screenTitle": {
+                          "value": "Custom Capes",
+                          "replacements": []
+                        },
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
                   {
                     "id": "80a1968a-853e-4ca8-9c70-6de7ddb732b1",
                     "contentType": "PersonaDurable",
@@ -3632,6 +4926,50 @@
                       }
                     ],
                     "startDate": "2025-10-25T12:00:00Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!BedrockCosmos",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "screenTitle": {
+                          "value": "Custom Capes",
+                          "replacements": []
+                        },
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
+                    "id": "505ae060-ec73-4d88-84b1-74de9b7c898f",
+                    "contentType": "PersonaDurable",
+                    "title": "Block Of Emerald Cape",
+                    "creatorName": "Liefubledo",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/BlockOfEmeraldCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/BlockOfEmeraldCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "common",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "69ecf7fa-c883-4fe1-aa17-e165239e786b",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-08-18T21:15:45Z",
                     "namedLinksToInfoMap": {
                       "dr.persona_creator_page": {
                         "linksTo": "PersonaCreatorPage_master_player_account!BedrockCosmos",
@@ -3734,6 +5072,46 @@
                     }
                   },
                   {
+                    "id": "2be802db-df1a-403c-a8e5-a83d09e6f539",
+                    "contentType": "PersonaDurable",
+                    "title": "Blossom Cape",
+                    "creatorName": "Essential",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/Essential/BlossomCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/Essential/BlossomCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "legendary",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "c28a0e7f-35ba-4dee-a784-49fe521b0992",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-04-27T11:36:09Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!Essential",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
                     "id": "aae7860e-fc65-4dee-a261-5b31018a1aff",
                     "contentType": "PersonaDurable",
                     "title": "Breeze Cape",
@@ -3817,6 +5195,206 @@
                           "value": "Custom Capes",
                           "replacements": []
                         },
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
+                    "id": "8cd61655-67ca-42e8-bffa-84edfc68c3fb",
+                    "contentType": "PersonaDurable",
+                    "title": "Copper Golem Cape",
+                    "creatorName": "Essential",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/Essential/CopperGolemCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/Essential/CopperGolemCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "legendary",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "c8b19ce8-557e-42bf-a452-bab3739b64ca",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-04-27T11:28:35Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!Essential",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
+                    "id": "2c018d95-d44d-4b6b-b8a1-7135411ef257",
+                    "contentType": "PersonaDurable",
+                    "title": "Copper Golem (Exposed) Cape",
+                    "creatorName": "Essential",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/Essential/CopperGolemExposedCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/Essential/CopperGolemExposedCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "legendary",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "bc79bee1-477d-49c1-9582-65a1223877ba",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-04-27T11:32:08Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!Essential",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
+                    "id": "def17786-1e66-44ee-aace-6f7ce7037dc0",
+                    "contentType": "PersonaDurable",
+                    "title": "Copper Golem (Weathered) Cape",
+                    "creatorName": "Essential",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/Essential/CopperGolemWeatheredCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/Essential/CopperGolemWeatheredCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "legendary",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "bbe12dde-1cd2-4639-9ec9-f19d78e47485",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-04-27T11:32:41Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!Essential",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
+                    "id": "1e20accc-ce9d-49ff-b9fd-88dff3f8ee98",
+                    "contentType": "PersonaDurable",
+                    "title": "Copper Golem (Oxidized) Cape",
+                    "creatorName": "Essential",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/Essential/CopperGolemOxidizedCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/Essential/CopperGolemOxidizedCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "legendary",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "9097cdc1-8b4b-4975-8b68-1c22ce1a86d3",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-04-27T11:33:36Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!Essential",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
+                    "id": "1ef8a9ed-7bae-432c-bd86-953269ca0531",
+                    "contentType": "PersonaDurable",
+                    "title": "Creaking Cape",
+                    "creatorName": "Essential",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/Essential/CreakingCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/Essential/CreakingCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "legendary",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "6dd88cec-2d57-491f-ba4d-d9c2f41798e4",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-04-27T11:37:11Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!Essential",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
                         "navigateInPlace": false
                       }
                     }
@@ -4042,6 +5620,50 @@
                     }
                   },
                   {
+                    "id": "9f3a002b-b223-4647-9aa7-846ce7f5ffa4",
+                    "contentType": "PersonaDurable",
+                    "title": "Emerald Cape",
+                    "creatorName": "JakeMCPE",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/EmeraldCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/EmeraldCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "common",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "46d73d7b-08ac-4ad1-9df7-c1961b782366",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-08-18T21:16:22Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!BedrockCosmos",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "screenTitle": {
+                          "value": "Custom Capes",
+                          "replacements": []
+                        },
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
                     "id": "8228887d-30bb-44b8-978a-22fc464ff037",
                     "contentType": "PersonaDurable",
                     "title": "Enchanting Table Cape",
@@ -4130,6 +5752,166 @@
                     }
                   },
                   {
+                    "id": "852bea8b-3645-4ef8-959b-b0dd23285e24",
+                    "contentType": "PersonaDurable",
+                    "title": "Essential CubeCraft Cape",
+                    "creatorName": "Essential",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/Essential/EssentialCubeCraftCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/Essential/EssentialCubeCraftCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "epic",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "abdf8792-936b-4a97-bd84-375cb90e43ab",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-04-27T11:02:03Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!Essential",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
+                    "id": "8cd0c142-1562-4212-9c27-c38f2ef0f325",
+                    "contentType": "PersonaDurable",
+                    "title": "Essential Discord Cape",
+                    "creatorName": "Essential",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/Essential/EssentialDiscordCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/Essential/EssentialDiscordCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "rare",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "04ef3712-d5ad-4a5e-b172-98e3b3ab427a",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-04-27T11:25:17Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!Essential",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
+                    "id": "95a65048-d96d-4061-8c4c-8dfb3343ea6c",
+                    "contentType": "PersonaDurable",
+                    "title": "Essential Pride Cape 1",
+                    "creatorName": "Essential",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/Essential/EssentialPrideCape1.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/Essential/EssentialPrideCape1.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "common",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "e3e13cc6-a1cf-4839-96af-5f50686e76d9",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-04-27T11:38:54Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!Essential",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
+                    "id": "48d3ae91-5066-40f1-83f6-0a9d56166eff",
+                    "contentType": "PersonaDurable",
+                    "title": "Essential Pride Cape 2",
+                    "creatorName": "Essential",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/Essential/EssentialPrideCape2.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/Essential/EssentialPrideCape2.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "common",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "d4bcd439-d36f-4c30-b1e1-c7c4d02fa6f5",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-04-27T11:39:28Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!Essential",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
                     "id": "796e63d1-a146-4c63-b736-b9f0ce553ff2",
                     "contentType": "PersonaDurable",
                     "title": "Eye Of Ender Cape",
@@ -4160,6 +5942,50 @@
                       }
                     ],
                     "startDate": "2025-10-25T12:00:00Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!BedrockCosmos",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "screenTitle": {
+                          "value": "Custom Capes",
+                          "replacements": []
+                        },
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
+                    "id": "a36ea909-8876-46a8-bddb-c4116e63c9e6",
+                    "contentType": "PersonaDurable",
+                    "title": "Fire Cape",
+                    "creatorName": "Spyynz",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/FireCape1.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/FireCape1.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "common",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "e884dba6-c396-4149-9856-734dcf0e14c6",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-08-18T21:42:40Z",
                     "namedLinksToInfoMap": {
                       "dr.persona_creator_page": {
                         "linksTo": "PersonaCreatorPage_master_player_account!BedrockCosmos",
@@ -4350,6 +6176,50 @@
                     }
                   },
                   {
+                    "id": "f4073563-8096-49a3-b590-9d1bc77a20c7",
+                    "contentType": "PersonaDurable",
+                    "title": "Guardian Cape",
+                    "creatorName": "Unknown",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/GuardianCape2.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/GuardianCape2.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "common",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "08d3b4bb-88ce-44c2-a52d-668baa386ba8",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-08-18T21:43:00Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!BedrockCosmos",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "screenTitle": {
+                          "value": "Custom Capes",
+                          "replacements": []
+                        },
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
                     "id": "ae573c14-0b8b-4bac-bd27-8bf84116f4f2",
                     "contentType": "PersonaDurable",
                     "title": "Hardcore Cape",
@@ -4438,6 +6308,94 @@
                     }
                   },
                   {
+                    "id": "86c248d2-0615-40ff-afc1-e8d6a04435ed",
+                    "contentType": "PersonaDurable",
+                    "title": "M Cape",
+                    "creatorName": "SwagerOnline",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/MCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/MCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "common",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "d4e2d718-227b-44a8-9bb5-30231b9e5d77",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2025-10-25T12:00:00Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!BedrockCosmos",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "screenTitle": {
+                          "value": "Custom Capes",
+                          "replacements": []
+                        },
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
+                    "id": "8b7e5613-3394-43a5-8655-022bf2be0d6f",
+                    "contentType": "PersonaDurable",
+                    "title": "Melon Cape",
+                    "creatorName": "JakeMCPE",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/MelonCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/MelonCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "common",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "40f03708-d95b-43a9-a9ba-885505c25cdb",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2025-10-25T12:00:00Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!BedrockCosmos",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "screenTitle": {
+                          "value": "Custom Capes",
+                          "replacements": []
+                        },
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
                     "id": "4ca17959-173d-4ae0-ae15-d114ac23bb02",
                     "contentType": "PersonaDurable",
                     "title": "Microsoft Cape",
@@ -4482,6 +6440,86 @@
                     }
                   },
                   {
+                    "id": "c3ee626e-91a6-4a8b-8d49-fd0f6ab2ba65",
+                    "contentType": "PersonaDurable",
+                    "title": "Nautilus Cape",
+                    "creatorName": "Essential",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/Essential/NautilusCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/Essential/NautilusCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "legendary",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "147e5fa7-22a2-48b9-bb26-c62dec84fd18",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-04-27T11:26:31Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!Essential",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
+                    "id": "49b293c9-c0b7-4100-a760-17d213e9417e",
+                    "contentType": "PersonaDurable",
+                    "title": "Nautilus (Zombie) Cape",
+                    "creatorName": "Essential",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/Essential/NautilusZombieCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/Essential/NautilusZombieCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "legendary",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "c00b714d-3209-46a5-8dc3-a01b978a4790",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-04-27T11:27:05Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!Essential",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
                     "id": "0e1d924c-9eb6-42d5-baeb-706335c268e2",
                     "contentType": "PersonaDurable",
                     "title": "Nether Star Cape",
@@ -4512,6 +6550,50 @@
                       }
                     ],
                     "startDate": "2025-10-25T12:00:00Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!BedrockCosmos",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "screenTitle": {
+                          "value": "Custom Capes",
+                          "replacements": []
+                        },
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
+                    "id": "86dcf5d2-6a31-4a78-a0fb-53d5f798f641",
+                    "contentType": "PersonaDurable",
+                    "title": "Oak Door Cape",
+                    "creatorName": "Liefubledo",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/OakDoorCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/OakDoorCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "common",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "96de2ab0-1ed2-47d0-9dab-6be1bd01d93d",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-08-18T21:18:02Z",
                     "namedLinksToInfoMap": {
                       "dr.persona_creator_page": {
                         "linksTo": "PersonaCreatorPage_master_player_account!BedrockCosmos",
@@ -4746,6 +6828,94 @@
                     }
                   },
                   {
+                    "id": "27076531-21e4-4f5a-9e2e-0c6047edb317",
+                    "contentType": "PersonaDurable",
+                    "title": "Poke Ball Cape",
+                    "creatorName": "Avalanche_Ali",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/PokeBallCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/PokeBallCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "common",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "fb2f936c-c0c5-44c9-867b-a5b7d9d2f33d",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-08-18T22:10:28Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!BedrockCosmos",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "screenTitle": {
+                          "value": "Custom Capes",
+                          "replacements": []
+                        },
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
+                    "id": "c313e412-c582-4e9a-bd9d-aee981565a72",
+                    "contentType": "PersonaDurable",
+                    "title": "Potato Cape",
+                    "creatorName": "JakeMCPE",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/PotatoCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/PotatoCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "common",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "12d6d5b9-b982-4a03-8275-d08fbd393f8f",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-08-18T21:20:00Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!BedrockCosmos",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "screenTitle": {
+                          "value": "Custom Capes",
+                          "replacements": []
+                        },
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
                     "id": "449308f3-1f33-4b92-ae94-f7fb198e2c01",
                     "contentType": "PersonaDurable",
                     "title": "Pumpkin Cape",
@@ -4776,6 +6946,262 @@
                       }
                     ],
                     "startDate": "2025-10-25T12:00:00Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!BedrockCosmos",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "screenTitle": {
+                          "value": "Custom Capes",
+                          "replacements": []
+                        },
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
+                    "id": "dee1ead7-6f6c-45d7-b647-5e733ef90a5b",
+                    "contentType": "PersonaDurable",
+                    "title": "Sky Cape",
+                    "creatorName": "Essential",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/Essential/SkyCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/Essential/SkyCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "legendary",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "faa132bf-4f94-45d0-afbd-e92aac77479b",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-04-27T11:34:33Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!Essential",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
+                    "id": "f8a54840-f633-4597-abdd-41f6c9a86f37",
+                    "contentType": "PersonaDurable",
+                    "title": "Slime Cape",
+                    "creatorName": "MinecraftCapes",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/SlimeCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/SlimeCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "common",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "47545ffd-4714-4750-83ae-f03963f828ca",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-04-27T11:37:42Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!BedrockCosmos",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "screenTitle": {
+                          "value": "Custom Capes",
+                          "replacements": []
+                        },
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
+                    "id": "8fb07868-d2e7-4b06-84f8-fc38e4f6cd9a",
+                    "contentType": "PersonaDurable",
+                    "title": "Sniffer Cape",
+                    "creatorName": "Essential",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/Essential/SnifferCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/Essential/SnifferCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "legendary",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "41dfccaa-706b-4b6f-8d10-9d8be954d066",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-04-27T11:37:42Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!Essential",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
+                    "id": "007b46cc-421c-4ee3-8c7a-a2b63b8582e8",
+                    "contentType": "PersonaDurable",
+                    "title": "Soul Fire Cape",
+                    "creatorName": "Spyynz",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/SoulFireCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/SoulFireCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "common",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "1c16efba-4fce-4ecb-8091-d2ce9589782f",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-08-18T21:20:55Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!BedrockCosmos",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "screenTitle": {
+                          "value": "Custom Capes",
+                          "replacements": []
+                        },
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
+                    "id": "dabf1c6d-e561-4dc4-bafd-636e8a6c4e95",
+                    "contentType": "PersonaDurable",
+                    "title": "Space Invaders Cape",
+                    "creatorName": "Avalanche_Ali",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/SpaceInvadersCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/SpaceInvadersCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "common",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "10a3fc26-1f70-4c45-8297-363647d9e5fa",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-08-18T21:21:22Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!BedrockCosmos",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "screenTitle": {
+                          "value": "Custom Capes",
+                          "replacements": []
+                        },
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
+                    "id": "64f80879-ff7c-4490-81f8-f081d2dc1bb5",
+                    "contentType": "PersonaDurable",
+                    "title": "Squid Cape",
+                    "creatorName": "MinecraftCapes",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/SquidCape2.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/SquidCape2.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "common",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "fc0c86da-e012-4b75-b37f-0bd0ff6ed997",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-04-27T11:34:33Z",
                     "namedLinksToInfoMap": {
                       "dr.persona_creator_page": {
                         "linksTo": "PersonaCreatorPage_master_player_account!BedrockCosmos",
@@ -4922,6 +7348,47 @@
                     }
                   },
                   {
+                    "id": "0e377825-9488-4496-b75a-21de4b008b0a",
+                    "contentType": "PersonaDurable",
+                    "title": "Tiny Takeover Cape",
+                    "description": "§",
+                    "creatorName": "Essential",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/Essential/TinyTakeoverCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/Essential/TinyTakeoverCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "legendary",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "3ddf71f3-8eb2-4491-9b48-cd1c8bf6f465",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-03-30T12:00:00Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!Essential",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
                     "id": "503017f7-c1e4-4e34-81d6-fc980f28f416",
                     "contentType": "PersonaDurable",
                     "title": "Totem Of Undying Cape",
@@ -4961,6 +7428,86 @@
                           "value": "Custom Capes",
                           "replacements": []
                         },
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
+                    "id": "cae495c4-7242-4504-a107-e4566fb8dc0d",
+                    "contentType": "PersonaDurable",
+                    "title": "Trial Cape",
+                    "creatorName": "Essential",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/Essential/TrialCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/Essential/TrialCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "legendary",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "8c5cf4ee-7df9-4b5f-b623-d4c876762df1",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-04-27T11:23:17Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!Essential",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
+                    "id": "6344711f-031f-4a4b-a186-1a0293bef194",
+                    "contentType": "PersonaDurable",
+                    "title": "Wildflower Cape",
+                    "creatorName": "Essential",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/Essential/WildflowerCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/Essential/WildflowerCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "legendary",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "6c6e36e6-d28e-4eac-bdcb-34db5f652b1e",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-04-27T11:22:32Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!Essential",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
                         "navigateInPlace": false
                       }
                     }
@@ -5008,51 +7555,6 @@
                         "navigateInPlace": false
                       }
                     }
-                  },
-                  {
-                    "id": "0e377825-9488-4496-b75a-21de4b008b0a",
-                    "contentType": "PersonaDurable",
-                    "title": "Tiny Takeover Cape",
-                    "description": "§",
-                    "creatorName": "Essential",
-                    "thumbnail": {
-                      "tag": "Thumbnail",
-                      "type": "Thumbnail",
-                      "url": "https://capes.bedrock-cosmos.app/icons/Essential/TinyTakeoverCape.png",
-                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/Essential/TinyTakeoverCape.png"
-                    },
-                    "price": {
-                      "listPrice": 0,
-                      "realmsInfo": {
-                        "inRealmsPlus": false
-                      },
-                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
-                      "virtualCurrencyType": "Minecoin"
-                    },
-                    "pieceType": "persona_capes",
-                    "rarity": "legendary",
-                    "ownership": "Purchased",
-                    "packType": "Persona",
-                    "packIdentity": [
-                      {
-                        "type": "persona_piece",
-                        "uuid": "3ddf71f3-8eb2-4491-9b48-cd1c8bf6f465",
-                        "version": "1.0.0"
-                      }
-                    ],
-                    "startDate": "2026-03-30T12:00:00Z",
-                    "namedLinksToInfoMap": {
-                      "dr.persona_creator_page": {
-                        "linksTo": "PersonaCreatorPage_master_player_account!Essential",
-                        "linkType": "external",
-                        "displayType": "store_layout.character_creator_screen",
-                        "navigateInPlace": false,
-                        "screenTitle": {
-                          "value": "Essential Mod Capes",
-                          "replacements": []
-                        }
-                      }
-                    }
                   }
                 ],
                 "totalItems": 400,
@@ -5084,8 +7586,8 @@
                     "font": "default",
                     "showBackground": false,
                     "showOutline": false,
-                    "indent": 0,
-                    "buttonWidth": 0,
+                    "indent": 0.0,
+                    "buttonWidth": 0.0,
                     "color": [0.243, 0.776, 0.839, 1],
                     "offerControlIdType": "None"
                   }
@@ -5100,16 +7602,16 @@
             "components": [
               {
                 "text": {
-                  "value": " Creator Capes (2)",
+                  "value": "Creator Capes (6)",
                   "style": {
                     "highlightColor": [],
                     "alignment": "Left",
-                    "textColor": [0.098, 0.247, 0.608, 1],
+                    "textColor": [0.098, 0.247, 0.608, 1.0],
                     "font": "MinecraftTen",
                     "showBackground": false,
                     "showOutline": false,
-                    "indent": 0,
-                    "buttonWidth": 0,
+                    "indent": 0.0,
+                    "buttonWidth": 0.0,
                     "color": [],
                     "offerControlIdType": "None"
                   },
@@ -5129,12 +7631,12 @@
                   "style": {
                     "highlightColor": [],
                     "alignment": "Left",
-                    "textColor": [0.243, 0.776, 0.839, 1],
+                    "textColor": [0.243, 0.776, 0.839, 1.0],
                     "font": "SmoothWithEmoticons",
                     "showBackground": false,
                     "showOutline": false,
-                    "indent": 0,
-                    "buttonWidth": 0,
+                    "indent": 0.0,
+                    "buttonWidth": 0.0,
                     "color": [],
                     "offerControlIdType": "None"
                   }
@@ -5189,6 +7691,138 @@
                     }
                   },
                   {
+                    "id": "e09f5be3-e610-4f4f-9477-2e68a5034e38",
+                    "contentType": "PersonaDurable",
+                    "title": "DL0ZE Cape",
+                    "creatorName": "DL0ZE - §lCLICK HERE FOR MORE CAPES!",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/CreatorCapes/DL0ZE/DL0ZECape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/CreatorCapes/DL0ZE/DL0ZECape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "rare",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "80a97f0f-206e-4004-8fbc-7350d20b1176",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2025-10-25T12:00:00Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!DL0ZE",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "screenTitle": {
+                          "value": "DL0ZE",
+                          "replacements": []
+                        },
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
+                    "id": "720e267e-ef85-4a29-a1b9-066a0c00901e",
+                    "contentType": "PersonaDurable",
+                    "title": "NAC Cape",
+                    "creatorName": "NAC - §lCLICK HERE FOR MORE CAPES!",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/CreatorCapes/NAC/NACCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/CreatorCapes/NAC/NACCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "rare",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "e2b788be-8ce7-49ec-ab23-45d2478fb220",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2025-10-25T12:00:00Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!NAC",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "screenTitle": {
+                          "value": "NAC",
+                          "replacements": []
+                        },
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
+                    "id": "88b7ad01-d26b-4b03-aee4-d0f15db6181b",
+                    "contentType": "PersonaDurable",
+                    "title": "Sability Cape",
+                    "creatorName": "Sability - §lCLICK HERE FOR MORE CAPES!",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/CreatorCapes/Sability/SabilityCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/CreatorCapes/Sability/SabilityCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "rare",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "59517c87-a04c-4076-9940-ef6d1cc8d535",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2025-10-25T12:00:00Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!Sability",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "screenTitle": {
+                          "value": "Sability",
+                          "replacements": []
+                        },
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
                     "id": "b178226d-1fe8-45bd-b2a2-b527be0f90cf",
                     "contentType": "PersonaDurable",
                     "title": "Stars Cape",
@@ -5231,6 +7865,50 @@
                         "navigateInPlace": false
                       }
                     }
+                  },
+                  {
+                    "id": "f49fca50-7aec-4e7d-8d41-627ba15b1c16",
+                    "contentType": "PersonaDurable",
+                    "title": "Wizardry Cape",
+                    "creatorName": "Wizardry - §lCLICK HERE FOR MORE CAPES!",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/CreatorCapes/Wizardry/WizardryCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/CreatorCapes/Wizardry/WizardryCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "rare",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "ec335cc2-01dc-407e-8cc4-fec7851c749a",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2025-10-25T12:00:00Z",
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!Wizardry",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "screenTitle": {
+                          "value": "Wizardry",
+                          "replacements": []
+                        },
+                        "navigateInPlace": false
+                      }
+                    }
                   }
                 ],
                 "totalItems": 400,
@@ -5262,8 +7940,8 @@
                     "font": "default",
                     "showBackground": false,
                     "showOutline": false,
-                    "indent": 0,
-                    "buttonWidth": 0,
+                    "indent": 0.0,
+                    "buttonWidth": 0.0,
                     "color": [0.243, 0.776, 0.839, 1],
                     "offerControlIdType": "None"
                   }
@@ -5282,12 +7960,12 @@
                   "style": {
                     "highlightColor": [],
                     "alignment": "Left",
-                    "textColor": [1, 1, 1],
+                    "textColor": [1.0, 1.0, 1.0],
                     "font": "MinecraftTen",
                     "showBackground": false,
                     "showOutline": false,
-                    "indent": 0,
-                    "buttonWidth": 0,
+                    "indent": 0.0,
+                    "buttonWidth": 0.0,
                     "color": [],
                     "offerControlIdType": "None"
                   },
@@ -6101,7 +8779,7 @@
                   {
                     "id": "a0ca27b0-3e20-4740-b42b-79354f0b4158",
                     "contentType": "PersonaDurable",
-                    "title": "Hephaestus's Hammer Cape",
+                    "title": "Hephaestus's Cape",
                     "creatorName": "Greek Mythology Mash-up",
                     "thumbnail": {
                       "tag": "Thumbnail",

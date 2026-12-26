@@ -181,6 +181,18 @@
   },
   // Creator Packs
   {
+    "uuid": "4c7836bf-ea15-46ec-9868-33fe9b455631",
+    "response": "SkinPacks\\Creators\\Alleis_Elis\\Search_AlleisSkinPack.json"
+  },
+  {
+    "uuid": "262c9840-c332-48d2-b62f-6c19ad0f7aa6",
+    "response": "SkinPacks\\Creators\\Alleis_Elis\\Search_AlleisSlopPack.json"
+  },
+  {
+    "uuid": "60d6c1f6-ba2c-4086-ae92-bb46f90f3b74",
+    "response": "SkinPacks\\Creators\\Alleis_Elis\\Search_VariousGirls.json"
+  },
+  {
     "uuid": "342df268-636d-4f2b-a971-8350eb4fc440",
     "response": "SkinPacks\\Creators\\BionicBen\\Search_6thBirthdaySkinPack.json"
   },
@@ -229,6 +241,22 @@
     "response": "SkinPacks\\Creators\\Exports\\Search_EMC8.json"
   },
   {
+    "uuid": "5fe7c32b-fd56-44ba-b2a1-a549cccc17fd",
+    "response": "SkinPacks\\Creators\\Exports\\Search_EMC9.json"
+  },
+  {
+    "uuid": "8d4eb2f0-d468-4e64-a485-06e948caed48",
+    "response": "SkinPacks\\Creators\\Mono\\Search_CasualKnightsSkinPack.json"
+  },
+  {
+    "uuid": "d3fabdf1-3e91-4903-ac95-db2b2d752f8e",
+    "response": "SkinPacks\\Creators\\SRG64\\Search_SRGsVoxelSkinPack.json"
+  },
+  {
+    "uuid": "f978adc0-729f-406d-bc0c-08cfbf5f9c30",
+    "response": "SkinPacks\\Creators\\YEH\\Search_LEGOMinecraftSkinPack.json"
+  },
+  {
     "uuid": "2f8d9fb8-c3c9-47d5-8460-e15da1a528fb",
     "response": "SkinPacks\\Creators\\YEH\\Search_REPOSEMIBOTS.json"
   },
@@ -238,7 +266,7 @@
   },
   {
     "uuid": "ec24d5bb-c72d-4ca7-a684-4de5be42e126",
-    "response": "SkinPacks\\Creators\\ZeroMISTER_JA\\Search_BlackHole.json"
+    "response": "SkinPacks\\Creators\\ZeroMISTER_JA\\Search_BlackHoleSkinPack.json"
   },
   {
     "uuid": "a7952402-135e-4f5d-abea-5b738904e2c4",
@@ -246,7 +274,7 @@
   },
   {
     "uuid": "7489dfb0-f606-41fc-9bfb-c7ef396d8358",
-    "response": "SkinPacks\\Creators\\ZeroMISTER_JA\\Search_Doraemon.json"
+    "response": "SkinPacks\\Creators\\ZeroMISTER_JA\\Search_DoraemonSkinPack.json"
   },
   {
     "uuid": "b53d0382-a1e0-4707-9dd2-92ccae001033",
@@ -254,6 +282,11 @@
   },
   {
     "uuid": "863a125c-4fd6-413d-8f82-a3ab232e69ec",
-    "response": "SkinPacks\\Creators\\ZeroMISTER_JA\\Search_NeonGenesisEvangelion.json"
+    "response": "SkinPacks\\Creators\\ZeroMISTER_JA\\Search_NeonGenesisEvangelionSkinPack.json"
+  },
+  // Cape Physics
+  {
+    "uuid": "7b5cac88-d90d-483f-8e4e-e4e1aaa47787",
+    "response": "Other\\CapePhysics\\Search_CapePhysics.json"
   }
 ]

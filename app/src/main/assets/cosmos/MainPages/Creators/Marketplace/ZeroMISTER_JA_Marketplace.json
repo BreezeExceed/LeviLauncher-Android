@@ -94,7 +94,7 @@
                   {
                     "id": "b96ad5fb-f58c-4a92-bbbc-44bb9244e732",
                     "contentType": "MarketplaceDurableCatalog_V1.2",
-                    "title": "Black Hole",
+                    "title": "Black Hole Skin Pack",
                     "creatorName": "ZeroMISTER JA",
                     "thumbnail": {
                       "tag": "Thumbnail",
@@ -116,7 +116,7 @@
                       "linkType": "pageId",
                       "displayType": "store_layout.store_data_driven_screen",
                       "screenTitle": {
-                        "value": "ZeroMISTER JA",
+                        "value": "Black Hole Skin Pack",
                         "replacements": []
                       },
                       "navigateInPlace": false
@@ -128,7 +128,7 @@
                       "behaviors": 0,
                       "addOns": 0
                     },
-                    "flags": ["New"],
+                    "flags": [],
                     "ownership": "NotOwned",
                     "packType": "SkinPack",
                     "packIdentity": [
@@ -173,19 +173,19 @@
                       "linkType": "pageId",
                       "displayType": "store_layout.store_data_driven_screen",
                       "screenTitle": {
-                        "value": "ZeroMISTER JA",
+                        "value": "Detective Conan Skin Pack",
                         "replacements": []
                       },
                       "navigateInPlace": false
                     },
                     "statistics": {
-                      "skins": 11,
+                      "skins": 10,
                       "worlds": 0,
                       "textures": 0,
                       "behaviors": 0,
                       "addOns": 0
                     },
-                    "flags": ["New"],
+                    "flags": [],
                     "ownership": "NotOwned",
                     "packType": "SkinPack",
                     "packIdentity": [
@@ -208,7 +208,7 @@
                   {
                     "id": "ae90416f-1942-4c2b-a675-8d947fc53cf1",
                     "contentType": "MarketplaceDurableCatalog_V1.2",
-                    "title": "Doraemon",
+                    "title": "Doraemon Skin Pack",
                     "creatorName": "ZeroMISTER JA",
                     "thumbnail": {
                       "tag": "Thumbnail",
@@ -230,7 +230,7 @@
                       "linkType": "pageId",
                       "displayType": "store_layout.store_data_driven_screen",
                       "screenTitle": {
-                        "value": "ZeroMISTER JA",
+                        "value": "Doraemon Skin Pack",
                         "replacements": []
                       },
                       "navigateInPlace": false
@@ -242,7 +242,7 @@
                       "behaviors": 0,
                       "addOns": 0
                     },
-                    "flags": ["New"],
+                    "flags": [],
                     "ownership": "NotOwned",
                     "packType": "SkinPack",
                     "packIdentity": [
@@ -287,7 +287,7 @@
                       "linkType": "pageId",
                       "displayType": "store_layout.store_data_driven_screen",
                       "screenTitle": {
-                        "value": "ZeroMISTER JA",
+                        "value": "Hotel Transylvania Skin Pack",
                         "replacements": []
                       },
                       "navigateInPlace": false
@@ -299,7 +299,7 @@
                       "behaviors": 0,
                       "addOns": 0
                     },
-                    "flags": ["New"],
+                    "flags": [],
                     "ownership": "NotOwned",
                     "packType": "SkinPack",
                     "packIdentity": [
@@ -322,7 +322,7 @@
                   {
                     "id": "f6303374-6ab5-4079-baa0-6200189aa6a2",
                     "contentType": "MarketplaceDurableCatalog_V1.2",
-                    "title": "Neon Genesis Evangelion",
+                    "title": "Neon Genesis Evangelion Skin Pack",
                     "creatorName": "ZeroMISTER JA",
                     "thumbnail": {
                       "tag": "Thumbnail",
@@ -344,7 +344,7 @@
                       "linkType": "pageId",
                       "displayType": "store_layout.store_data_driven_screen",
                       "screenTitle": {
-                        "value": "ZeroMISTER JA",
+                        "value": "Neon Genesis Evangelion Skin Pack",
                         "replacements": []
                       },
                       "navigateInPlace": false
@@ -356,7 +356,7 @@
                       "behaviors": 0,
                       "addOns": 0
                     },
-                    "flags": ["New"],
+                    "flags": [],
                     "ownership": "NotOwned",
                     "packType": "SkinPack",
                     "packIdentity": [
