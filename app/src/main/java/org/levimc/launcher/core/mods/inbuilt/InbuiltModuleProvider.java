@@ -100,6 +100,9 @@ public final class InbuiltModuleProvider {
         mods.add(create(activity, manager, overlayManager, ModIds.HOTBAR_SLOT,
                 R.string.inbuilt_mod_hotbar_slot, R.string.inbuilt_mod_hotbar_slot_desc,
                 groupName));
+        mods.add(create(activity, manager, overlayManager, ModIds.HTTP_INTERCEPTOR,
+                R.string.inbuilt_mod_http_interceptor, R.string.inbuilt_mod_http_interceptor_desc,
+                groupName));
 
         return mods;
     }

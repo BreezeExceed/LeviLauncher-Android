@@ -57,6 +57,7 @@ public class InbuiltOverlayManager {
     private FpsDisplayOverlay fpsDisplayOverlay;
     private CpsDisplayOverlay cpsDisplayOverlay;
     private ModMenuButton modMenuButton;
+    private HttpInterceptorOverlay httpInterceptorOverlay;
     private ModMenuOverlay modMenuOverlay;
     private boolean modMenuOpenedFromButton;
     private HudOverlay hudOverlay;
@@ -188,6 +189,7 @@ public class InbuiltOverlayManager {
         modActiveStates.put(ModIds.POJAV_CONTROLS, false);
         modActiveStates.put(ModIds.MORE_BUTTONS, false);
         modActiveStates.put(ModIds.HOTBAR_SLOT, false);
+        modActiveStates.put(ModIds.HTTP_INTERCEPTOR, true);
 
         modPositionMap.put(ModIds.QUICK_DROP, nextY + SPACING);
         modPositionMap.put(ModIds.CAMERA_PERSPECTIVE, nextY + SPACING * 2);
@@ -228,6 +230,7 @@ public class InbuiltOverlayManager {
 
         modMenuButton = new ModMenuButton(activity);
         modMenuButton.show(START_X, nextY);
+        showModOverlay(ModIds.HTTP_INTERCEPTOR);
         refreshExternalButtons();
         refreshRuntimeVisibility();
     }
@@ -372,6 +375,12 @@ public class InbuiltOverlayManager {
                 cursorOverlay.show(savedX, savedY);
                 overlays.add(cursorOverlay);
                 modOverlayMap.put(modId, cursorOverlay);
+                break;
+            case ModIds.HTTP_INTERCEPTOR:
+                if (httpInterceptorOverlay == null) {
+                    httpInterceptorOverlay = new HttpInterceptorOverlay(activity);
+                    httpInterceptorOverlay.show(0, 0);
+                }
                 break;
             case ModIds.GYRO:
                 gyroOverlay = (GyroOverlay) getKeybindController(ModIds.GYRO);

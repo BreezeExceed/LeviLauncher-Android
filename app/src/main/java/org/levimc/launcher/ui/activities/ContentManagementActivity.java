@@ -201,6 +201,8 @@ public class ContentManagementActivity extends BaseActivity {
 
         showProgressDialog(getString(R.string.importing_content));
 
+        showProgressDialog(getString(R.string.importing_content));
+
         contentImporter.importContent(uris, resourcePacksDir, behaviorPacksDir, skinPacksDir, worldsDir,
             new ContentImporter.ImportCallback() {
                 @Override

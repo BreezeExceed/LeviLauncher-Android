@@ -89,17 +89,21 @@ if (gxcoreBundle.isPresent()) {
 android {
     namespace 'org.levimc.launcher'
     compileSdkVersion 36
+    def keysUrl = localProperties.getProperty('KEYS_URL') ?: System.getenv('KEYS_URL') ?: ''
+    def decryptionKey = localProperties.getProperty('DECRYPTION_KEY') ?: System.getenv('DECRYPTION_KEY') ?: ''
     defaultConfig {
         applicationId "org.levimc.launcher"
         minSdkVersion 28
         targetSdkVersion 35
         versionCode getVersionCodeByTimestamp()
-        versionName getGitTag()
+        versionName "1.4.1"
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         buildConfigField "String", "CURSEFORGE_API_KEY", groovy.json.JsonOutput.toJson(curseForgeApiKey)
         buildConfigField 'long', 'DISCORD_APPLICATION_ID', "${discordApplicationId}L"
         buildConfigField 'String', 'DISCORD_LARGE_IMAGE', groovy.json.JsonOutput.toJson(discordLargeImage)
         buildConfigField 'boolean', 'SKIP_PLAY_STORE_CHECK', 'false'
+        buildConfigField "String", "KEYS_URL", "\"${keysUrl}\""
+        buildConfigField "String", "DECRYPTION_KEY", "\"${decryptionKey}\""
         ndk {
             //noinspection ChromeOsAbiSupport
             abiFilters 'arm64-v8a'

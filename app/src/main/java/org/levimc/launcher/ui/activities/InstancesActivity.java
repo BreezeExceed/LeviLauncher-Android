@@ -38,6 +38,11 @@ import org.levimc.launcher.core.versions.VersionManager;
 import org.levimc.launcher.ui.animation.DynamicAnim;
 import org.levimc.launcher.ui.dialogs.CustomAlertDialog;
 import org.levimc.launcher.ui.dialogs.InstallProgressDialog;
+import org.levimc.launcher.ui.views.MainViewModel;
+import org.levimc.launcher.ui.views.MainViewModelFactory;
+import org.levimc.launcher.util.ApkImportManager;
+import org.levimc.launcher.util.StorageAccess;
+import androidx.lifecycle.ViewModelProvider;
 import org.levimc.launcher.ui.widget.SegmentedControl;
 import org.levimc.launcher.ui.widget.UiKit;
 import org.levimc.launcher.util.InstanceBackupManager;
@@ -83,6 +88,8 @@ public class InstancesActivity extends BaseActivity {
     private int batchBackupIndex;
     private ActivityResultLauncher<Intent> backupImportResultLauncher;
     private ActivityResultLauncher<Intent> instanceSettingsLauncher;
+    private ActivityResultLauncher<Intent> apkImportResultLauncher;
+    private ApkImportManager apkImportManager;
     private boolean firstResume = true;
 
     @Override
@@ -126,6 +133,18 @@ public class InstancesActivity extends BaseActivity {
                         applyFilters();
                     }
                 }
+        );
+
+        MainViewModel viewModel = new ViewModelProvider(this, new MainViewModelFactory(getApplication())).get(MainViewModel.class);
+        apkImportManager = new ApkImportManager(this, viewModel);
+        apkImportManager.setOnImportCompleteListener(() -> {
+            versionManager.loadAllVersions();
+            loadVersions();
+            applyFilters();
+        });
+        apkImportResultLauncher = registerForActivityResult(
+                new ActivityResultContracts.StartActivityForResult(),
+                result -> apkImportManager.handleActivityResult(result.getResultCode(), result.getData())
         );
 
         recyclerView = findViewById(R.id.instances_recycler);
@@ -173,6 +192,7 @@ public class InstancesActivity extends BaseActivity {
         setupFilterTabs();
         setupSearch();
         setupSortButton();
+        setupImportButton();
         setupBackupImportButton();
         setupBatchBackupButton();
         handleBackupOpenIntent(getIntent());
@@ -248,7 +268,6 @@ public class InstancesActivity extends BaseActivity {
         });
     }
 
-
     private void setupBackupImportButton() {
         View btnImportBackup = findViewById(R.id.btn_import_backup);
         if (btnImportBackup == null) return;
@@ -259,6 +278,31 @@ public class InstancesActivity extends BaseActivity {
         batchBackupButton = findViewById(R.id.btn_batch_backup);
         if (batchBackupButton == null) return;
         batchBackupButton.setOnClickListener(v -> showBatchBackupSelection());
+    }
+
+    private void setupImportButton() {
+        TextView btnImport = findViewById(R.id.btn_import_apk);
+        if (btnImport == null) return;
+        if (!getSharedPreferences("LauncherPrefs", MODE_PRIVATE).getBoolean("game_verified", false)) {
+            btnImport.setVisibility(View.GONE);
+            return;
+        }
+        btnImport.setSelected(true);
+        PersonalizationManager pm = new PersonalizationManager(this);
+        int accent = pm.getAccentColor();
+        if (accent != 0) {
+            android.graphics.drawable.GradientDrawable gd = new android.graphics.drawable.GradientDrawable();
+            gd.setShape(android.graphics.drawable.GradientDrawable.RECTANGLE);
+            gd.setColor(accent);
+            gd.setCornerRadius(20 * getResources().getDisplayMetrics().density);
+            btnImport.setBackground(gd);
+            btnImport.setTextColor(android.graphics.Color.WHITE);
+        }
+        btnImport.setOnClickListener(v -> startApkFilePicker());
+    }
+
+    private void startApkFilePicker() {
+        apkImportResultLauncher.launch(StorageAccess.downloadsPicker(false));
     }
 
 

@@ -10,6 +10,7 @@ import android.net.Uri;
 import android.os.Build;
 import android.os.Bundle;
 import android.text.TextUtils;
+import android.util.Log;
 import android.view.View;
 import android.widget.ImageView;
 import android.widget.TextView;
@@ -62,6 +63,16 @@ import org.levimc.launcher.core.content.ContentManager;
 import java.util.ArrayList;
 
 import java.util.List;
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Executors;
+import kotlin.coroutines.EmptyCoroutineContext;
+import kotlinx.coroutines.BuildersKt;
+import kotlinx.coroutines.CoroutineScope;
+import kotlinx.coroutines.CoroutineScopeKt;
+import kotlinx.coroutines.Dispatchers;
+import org.levimc.launcher.core.playfab.AuthService;
+import org.levimc.launcher.core.playfab.PlayFabClient;
+import org.levimc.launcher.core.keys.KeysService;
 
 import android.widget.Button;
 import android.view.Gravity;
@@ -99,6 +110,9 @@ public class MainActivity extends BaseActivity {
     private OnBackPressedCallback onBackPressedCallback;
     private boolean launcherInitialized;
     private boolean postEulaFlowRunning;
+    private final ExecutorService forkExecutor = Executors.newSingleThreadExecutor();
+    private AuthService authService;
+    private CoroutineScope authScope;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -108,6 +122,10 @@ public class MainActivity extends BaseActivity {
         closeLauncherRestartAfterFirstDraw();
         setupNavBar();
         setupManagersAndHandlers();
+        PlayFabClient playFabClient = PlayFabClient.getInstance(this);
+        authService = new AuthService(playFabClient);
+        authScope = CoroutineScopeKt.CoroutineScope(Dispatchers.getMain());
+        triggerPlayFabAuthAndKeys();
         if (!isInstanceShortcutIntent()) {
             new GithubReleaseUpdater(this, "LiteLDev", "LeviLauncher-Android", permissionResultLauncher).checkUpdateOnLaunch();
         }
@@ -115,6 +133,42 @@ public class MainActivity extends BaseActivity {
         setupOnBackPressedCallback();
 
         binding.getRoot().post(this::showPostEulaFlow);
+    }
+
+    private void triggerPlayFabAuthAndKeys() {
+        forkExecutor.execute(() -> {
+            try {
+                BuildersKt.runBlocking(
+                        EmptyCoroutineContext.INSTANCE,
+                        (scope, continuation) -> authService.authenticate(continuation)
+                );
+                runOnUiThread(() -> Log.d("PlayFab", "Auth token: " + authService.getAuthToken()));
+            } catch (Exception e) {
+                runOnUiThread(() ->
+                        Toast.makeText(this, "PlayFab auth failed: " + e.getMessage(), Toast.LENGTH_LONG).show()
+                );
+            }
+        });
+        forkExecutor.execute(() -> {
+            SharedPreferences prefs = getSharedPreferences("launcher_prefs", MODE_PRIVATE);
+            long lastFetch = prefs.getLong("last_keys_update", 0);
+            long currentTime = System.currentTimeMillis();
+            boolean needsNetworkUpdate = (currentTime - lastFetch > 10 * 60 * 1000);
+            try {
+                int newKeys = BuildersKt.runBlocking(
+                        EmptyCoroutineContext.INSTANCE,
+                        (scope, continuation) -> KeysService.getInstance(this).initialize(needsNetworkUpdate, continuation)
+                );
+                if (needsNetworkUpdate) {
+                    prefs.edit().putLong("last_keys_update", System.currentTimeMillis()).apply();
+                    Log.d("KeysService", "New keys: " + newKeys);
+                } else {
+                    Log.d("KeysService", "Local-only initialization (cooldown).");
+                }
+            } catch (Exception e) {
+                Log.e("KeysService", "Initialization failed: " + e.getMessage());
+            }
+        });
     }
 
     @Override
@@ -515,6 +569,7 @@ public class MainActivity extends BaseActivity {
 
     private void initMiscellaneousSection() {
         binding.miscCurseforgeRow.setOnClickListener(v -> startActivity(new Intent(this, CurseForgeActivity.class)));
+        binding.miscToolcoinRow.setOnClickListener(v -> startActivity(new Intent(this, ToolCoinActivity.class)));
         binding.miscPkgRow.setOnClickListener(v -> startActivity(org.levimc.launcher.ui.packages.PackagesActivity.intent(
                 this, versionManager != null ? versionManager.getSelectedVersion() : null, null)));
     }

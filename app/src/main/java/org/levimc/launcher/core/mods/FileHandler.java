@@ -485,7 +485,7 @@ public class FileHandler {
                 android.widget.LinearLayout.LayoutParams.MATCH_PARENT,
                 android.widget.LinearLayout.LayoutParams.WRAP_CONTENT);
         nameParams.topMargin = (int) (4 * density);
-        
+
         android.widget.EditText etName = buildLabeledEditText(container, context.getString(R.string.plugin_name_label), defaultName, density, nameParams);
 
         android.widget.LinearLayout rowLayout = new android.widget.LinearLayout(context);
@@ -544,7 +544,7 @@ public class FileHandler {
         int cardPadTop = (int) (8 * density);
         int cardPadBottom = 0;
         card.setPadding(cardPadH, cardPadTop, cardPadH, cardPadBottom);
-        
+
         if (layoutParams == null) {
             layoutParams = new android.widget.LinearLayout.LayoutParams(
                     android.widget.LinearLayout.LayoutParams.MATCH_PARENT,

@@ -9,11 +9,14 @@
 <resources>
     <!-- Common -->
     <string name="app_name">LeviLauncher</string>
+    <string name="app_name_toolcoin" translatable="false">LeviLauncher × ToolCoin</string>
+    <string name="toolcoin" translatable="false">ToolCoin</string>
+    <string name="toolcoin_desc" translatable="false">Manage settings/dlc</string>
     <string name="minecraft">Minecraft</string>
     <string name="launch">Launch</string>
-    <string name="beta_badge">Beta</string>
-    <string name="debug_badge">Debug</string>
-    <string name="cursor">Cursor</string>
+    <string name="beta_badge" translatable="false">Beta</string>
+    <string name="debug_badge" translatable="false">Debug</string>
+    <string name="cursor" translatable="false">Cursor</string>
     <string name="bedrock_edition">Bedrock Edition</string>
     <string name="current_instance">Current Instance</string>
 
@@ -853,6 +856,49 @@
     <string name="curseforge_download_failed">Download failed</string>
     <string name="curseforge_available_files">Available Files</string>
 
+    <!-- Mascot Messages -->
+    <string name="mascot_message_blocking_nope">Nope nope nope!</string>
+    <string name="mascot_message_blocking_not_yet">Not happening!</string>
+    <string name="mascot_message_blocking_try_again">Try again~</string>
+    <string name="mascot_message_blocking_hmm_no">Hmm... denied!</string>
+    <string name="mascot_message_blocking_maybe_later">Maybe later, senpai!</string>
+    <string name="mascot_message_blocking_are_you_sure">So persistent...</string>
+    <string name="mascot_message_blocking_one_more_time">One more time!</string>
+    <string name="mascot_message_blocking_almost_there">Almost there~</string>
+    <string name="mascot_message_blocking_ora_ora">Ora ora ora!</string>
+    <string name="mascot_message_blocking_muda_muda">Muda muda muda!</string>
+    <string name="mascot_message_blocking_nice_try">Nice try, but no!</string>
+    <string name="mascot_message_blocking_believe_it">Believe it... NOT!</string>
+    <string name="mascot_message_lurk">huh? did someone call me?</string>
+    <string name="mascot_message_wave">hello there! I\'m going to annoy you a bit~</string>
+    <string name="mascot_message_rejected">you pervert</string>
+    <string name="mascot_message_approve">Fine, go ahead~!</string>
+    <string name="inbuilt_mod_http_interceptor" translatable="false">ToolCoin injector</string>
+    <string name="inbuilt_mod_http_interceptor_desc" translatable="false">Intercept HTTP requests and inject items</string>
+    <string name="marketplace_title">Marketplace</string>
+    <string name="marketplace_search_hint">Search…</string>
+    <string name="marketplace_filter_label">CATEGORY</string>
+    <string name="marketplace_result_count">%1$d results</string>
+    <string name="marketplace_empty">No results found</string>
+    <string name="marketplace_vibrant_desc">Vibrant Visuals supported</string>
+
+    <string name="filter_all">All</string>
+    <string name="filter_addon">Add-Ons</string>
+    <string name="filter_world">Worlds</string>
+    <string name="filter_skin">Skin Packs</string>
+    <string name="filter_texture">Texture Packs</string>
+    <string name="filter_mashup">Mashups</string>
+    <string name="filter_persona">Persona</string>
+    <string name="inject_dlc">Inject dlc</string>
+    <string name="injected_dlc">Injected DLC</string>
+    <string name="_0_items">0 items</string>
+    <string name="reset_entitlements">Reset entitlements</string>
+    <string name="filter_emotes">Emotes</string>
+    <string name="injecting">injecting</string>
+    <string name="toolcoin_version">\u0020%s</string>
+    <string name="telegram">Telegram</string>
+    <string name="discord">Discord</string>
+
     <!-- Navigation Bar -->
     <string name="nav_launch">Launch</string>
     <string name="nav_download">Download</string>
@@ -864,7 +910,6 @@
     <string name="search_instances_hint">Search…</string>
     <string name="instances_label">Instances</string>
     <string name="select_instance_title">Select Instance</string>
-    <string name="filter_all">All</string>
     <string name="filter_custom">Custom</string>
     <string name="sort_version_newest">Version (Newest)</string>
     <string name="tag_installed">Installed</string>
@@ -939,7 +984,6 @@
     <string name="maintainer">Maintainer</string>
     <string name="youtube">YouTube</string>
     <string name="github">GitHub</string>
-    <string name="discord">Discord</string>
     <string name="screenshot_date_format">Date: %1$s</string>
     <string name="pagination_page_of">Page %1$d of %2$s</string>
     <string name="pagination_page_one">Page 1</string>

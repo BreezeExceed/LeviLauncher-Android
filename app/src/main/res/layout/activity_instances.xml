@@ -102,6 +102,19 @@
                     app:iconSize="14dp"
                     app:icon="@drawable/ic_ui_download" />
 
+                <TextView
+                    android:id="@+id/btn_import_apk"
+                    style="@style/Widget.Levi.Button.Secondary"
+                    android:layout_width="wrap_content"
+                    android:layout_height="32dp"
+                    android:layout_marginStart="12dp"
+                    android:minHeight="32dp"
+                    android:gravity="center"
+                    android:paddingStart="14dp"
+                    android:paddingEnd="14dp"
+                    android:text="@string/import_apk"
+                    android:textSize="11sp" />
+
                 <com.google.android.material.button.MaterialButton
                     android:id="@+id/btn_import_backup"
                     style="@style/Widget.Levi.Button.Secondary"
